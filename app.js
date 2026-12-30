@@ -316,6 +316,7 @@ reader.addEventListener("pointerup", event => {
 reader.addEventListener("pointercancel", () => { swipeStart = null; });
 function selectStage(key, focus = false) {
   const stage = stages[key];
+  RehabScenes.deactivate();
   turnCard = () => {};
   swipeStart = null;
   pauseAllVideos();
@@ -345,6 +346,12 @@ function selectStage(key, focus = false) {
   }
   panel.setAttribute("aria-labelledby", `tab-${key}`);
   panel.innerHTML = `<span class="stage-label">${stage.label}</span><h3>${stage.title}</h3><p>${stage.description}</p><p class="stage-boundary">${stage.boundary}</p><details class="stage-goals"><summary>查看本阶段的三个目标</summary><ul>${stage.goals.map(goal => `<li>${goal}</li>`).join("")}</ul></details><a class="stage-practice-link" href="#practice">${stageContent[key].exercises.length || stageContent[key].featured.length ? "查看本阶段动作示范" : "查看本阶段安排"} ↓</a>`;
+  if (key === "sport" || key === "competition") {
+    RehabScenes.mount(panel, key === "sport"
+      ? ["check","clinician","专业功能测试","共同安排专项训练","先由团队确认准备度，再安排运动；术后时间不等于许可。","prepare"]
+      : ["paper","clinician","记录全面训练反应","团队复核比赛准备度","一起复核疼痛、肿胀与动作质量，再制定比赛安排。","prepare"],
+      panel.querySelector(".stage-goals"));
+  }
   const content = stageContent[key];
   document.querySelector("#practice-heading").textContent = content.heading;
   document.querySelector("#practice-context").textContent = `${stage.label}。${content.note}`;

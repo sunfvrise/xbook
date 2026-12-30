@@ -6,7 +6,8 @@ from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 core = ("index.html", "ankle/index.html", "stroke/index.html", "stroke/speech.js",
         "stroke/extra.js", "stroke/life-cases.js", "stroke/dialogues.js", "stroke/reader.css",
-        "guide.css", "styles.css", "app.js", "offline.js")
+        "guide.css", "styles.css", "app.js", "offline.js",
+        "scene-guides.js", "scene-guides.css", "stroke/scene-data.js")
 assets = {}
 for path in [*(root/name for name in core), *sorted((root/"resources/media").iterdir()),
              *sorted((root/"resources/speech").iterdir())]:

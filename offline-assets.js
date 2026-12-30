@@ -6,18 +6,18 @@ self.ASSETS = {
     "core": true
   },
   "ankle/index.html": {
-    "size": 12791,
-    "rev": "29a5b4ae691ef3422e6f6b76546df829ddfd88e2a8b70398c8c9fb9a12a881b2",
+    "size": 12895,
+    "rev": "beb345b6f0c18143bcd4f51a082a17629ef4ab58c5c1aa2c2c9c6f597e19aa67",
     "core": true
   },
   "stroke/index.html": {
-    "size": 15136,
-    "rev": "ce91bf3acddd22b8411776ed65ffcf75211a1266fbdb29d07d6a08d61177193a",
+    "size": 15454,
+    "rev": "7c9bae0f07a4419276a0030832d6f6a8a2575738dbbaaa4555517fbc83aee566",
     "core": true
   },
   "stroke/speech.js": {
-    "size": 14057,
-    "rev": "f79a28053c7a96468027c1b9413fd937a60e0f77527f58e3593612e319150971",
+    "size": 14292,
+    "rev": "44de7f698b6a8646b03d946355ad9bbbe97889c5ee56844e52d791c81585e797",
     "core": true
   },
   "stroke/extra.js": {
@@ -51,13 +51,28 @@ self.ASSETS = {
     "core": true
   },
   "app.js": {
-    "size": 38375,
-    "rev": "7c936fc9ec8cde4aa81a3167e7b1f24b4c1effbfe4bdb5a784c28c6d2ebf9b71",
+    "size": 38885,
+    "rev": "b03f0614e8353aaa7a76a6cbe6e2bd738089a5e7b182b2a06c99fa31770c75a0",
     "core": true
   },
   "offline.js": {
     "size": 3092,
     "rev": "c95c18d5b63e89321e3a6476a2ee53212bfeb5be887ede2c1ef66ef6e099cbca",
+    "core": true
+  },
+  "scene-guides.js": {
+    "size": 11582,
+    "rev": "e7eef8a6c186f5c246ab6a99c691ba21c6952893aa2787901eb33da7163bb5e6",
+    "core": true
+  },
+  "scene-guides.css": {
+    "size": 2800,
+    "rev": "13affd582133a1070118b2aa8fe9bee3da83e806f579c608297e580bb6975883",
+    "core": true
+  },
+  "stroke/scene-data.js": {
+    "size": 25318,
+    "rev": "64a0528d4361f57a52342d2ed30e7c0ba8198921ffde718f80f3154b06d4bb1f",
     "core": true
   },
   "resources/media/19视频单足平地提踵.mp4": {

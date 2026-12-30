@@ -152,6 +152,10 @@
     active = id; index = n; memory.set(id,n);
     const card = m.cards[n];
     player(card); m.container.replaceChildren(card); m.section.hidden = false;
+    if (id !== "speech" && !card.querySelector("img,video")) {
+      RehabScenes.mount(card, window.strokeScenes[card.querySelector("h3").textContent],
+        card.querySelector("ol,.note,.ref"));
+    } else RehabScenes.deactivate();
     if (pager.parentElement !== m.section) m.container.before(pager,quickPager);
     const heading=card.querySelector("h3");
     if (!card.querySelector(".card-head")) {
