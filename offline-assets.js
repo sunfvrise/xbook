@@ -6,8 +6,8 @@ self.ASSETS = {
     "core": true
   },
   "ankle/index.html": {
-    "size": 12448,
-    "rev": "16f7dee56e79beea904c07b6c6a96e336c4161b84fccfcdb8a64baa466d6943d",
+    "size": 12791,
+    "rev": "29a5b4ae691ef3422e6f6b76546df829ddfd88e2a8b70398c8c9fb9a12a881b2",
     "core": true
   },
   "stroke/index.html": {
@@ -16,8 +16,8 @@ self.ASSETS = {
     "core": true
   },
   "stroke/speech.js": {
-    "size": 12709,
-    "rev": "d2b53ed0d1eafd17fc534efc0023e46470ec81f0abd399fa868bcbc7da7a9348",
+    "size": 14057,
+    "rev": "f79a28053c7a96468027c1b9413fd937a60e0f77527f58e3593612e319150971",
     "core": true
   },
   "stroke/extra.js": {
@@ -36,8 +36,8 @@ self.ASSETS = {
     "core": true
   },
   "stroke/reader.css": {
-    "size": 5918,
-    "rev": "dc93c614b242a1b8f048d68291b203bfcbc31de50484686de49072a6aa473e70",
+    "size": 7378,
+    "rev": "84c8928bc9d52df60f1d8bd7a8ffa18e4d21f4ef1629f87afcad1c48ff0f9676",
     "core": true
   },
   "guide.css": {
@@ -46,13 +46,13 @@ self.ASSETS = {
     "core": true
   },
   "styles.css": {
-    "size": 12824,
-    "rev": "c32017b6a938fb6ff92f9843b1a5a6653c905ea5a59fb4e63d3008900d9101e3",
+    "size": 14306,
+    "rev": "56f51fd776a8e17b9a9ec5eafb4d951b4ea4029631542e8d6791d2fa77e1a1b5",
     "core": true
   },
   "app.js": {
-    "size": 37518,
-    "rev": "858fbf0b208f93460425360fba71b2b0bfe010f6f2371368abc476239a11f84b",
+    "size": 38375,
+    "rev": "7c936fc9ec8cde4aa81a3167e7b1f24b4c1effbfe4bdb5a784c28c6d2ebf9b71",
     "core": true
   },
   "offline.js": {

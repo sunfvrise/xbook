@@ -356,6 +356,15 @@ function selectStage(key, focus = false) {
   document.querySelector("#basic-media").innerHTML = featured.map(item => mediaMarkup(stageMedia(item, key))).join("");
   const primary = [...document.querySelectorAll("#featured-exercises > article, #basic-media > figure")];
   const pager = document.querySelector("#ankle-pager");
+  const quickPager = document.querySelector(".quick-page");
+  const seek = quickPager.querySelector("input");
+  function previewPage(i) {
+    const title = primary[i].querySelector("h3,h4").textContent;
+    quickPager.querySelector("output").textContent = `${i+1} / ${primary.length}`;
+    quickPager.querySelector(".seek-title").textContent = title;
+    seek.setAttribute("aria-valuetext", `第 ${i+1} 张，共 ${primary.length} 张。${title}`);
+    seek.style.setProperty("--progress", `${primary.length > 1 ? i / (primary.length - 1) * 100 : 0}%`);
+  }
   const back = pager.querySelector("[data-prev]"), forward = pager.querySelector("[data-next]");
   let position = 0;
   function turn(i, navigate = false) {
@@ -367,6 +376,8 @@ function selectStage(key, focus = false) {
     primary.forEach((card,j) => card.hidden = j !== i);
     back.disabled = i === 0; forward.disabled = i === primary.length-1;
     pager.querySelector("output").textContent = `${i+1} / ${primary.length}`;
+    seek.value = String(i+1);
+    previewPage(i);
     const title = primary[i].querySelector("h3,h4");
     title.tabIndex = -1;
     if (navigate) {
@@ -376,6 +387,13 @@ function selectStage(key, focus = false) {
     scheduleVideoFocus();
   }
   pager.hidden = primary.length < 2;
+  quickPager.hidden = primary.length < 2;
+  seek.max = String(Math.max(1,primary.length));
+  seek.oninput = () => previewPage(Number(seek.value)-1);
+  seek.onchange = () => {
+    const i = Number(seek.value)-1;
+    if (i !== position) turn(i);
+  };
   turnCard = delta => turn(position + delta, true);
   back.onclick = () => turnCard(-1);
   forward.onclick = () => turnCard(1);

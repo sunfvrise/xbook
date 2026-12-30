@@ -61,6 +61,7 @@
       <p class="playback-hint">视频在视野中心时静音播放。可暂停、开启声音或全屏。</p>
       <div id="ankle-reader">
       <nav id="ankle-pager" aria-label="本阶段动作翻页" hidden><button type="button" data-prev>← 上一张</button><div class="position"><output aria-live="polite"></output><small>也可左右滑动</small></div><button type="button" data-next>下一张 →</button></nav>
+      <div class="quick-page" hidden><div class="seek-label"><label for="card-seek">快速翻页</label><output id="seek-position" for="card-seek"></output></div><input id="card-seek" type="range" min="1" max="1" value="1" step="1" aria-describedby="seek-help"><p class="seek-title"></p><p id="seek-help">拖动选页，松手跳转</p></div>
       <div class="exercise-grid" id="featured-exercises"></div>
       <div class="media-grid" id="basic-media"></div>
       </div>

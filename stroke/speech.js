@@ -103,6 +103,24 @@
   pager.className = "pager"; pager.setAttribute("aria-label","案例翻页");
   pager.innerHTML = `<button type="button" data-prev aria-label="上一张练习">‹ 上一张</button><span class="position"></span><button type="button" data-next aria-label="下一张练习">下一张 ›</button>`;
   const prev = pager.querySelector("[data-prev]"), next = pager.querySelector("[data-next]");
+  const quickPager = document.createElement("div");
+  quickPager.className = "quick-page";
+  quickPager.innerHTML = `<div class="seek-label"><label for="card-seek">快速翻页</label><output id="seek-position" for="card-seek"></output></div><input id="card-seek" type="range" min="1" max="1" value="1" step="1" aria-describedby="seek-help"><p class="seek-title"></p><p id="seek-help">拖动选页，松手跳转</p>`;
+  const seek = quickPager.querySelector("input");
+  function previewPage(n) {
+    const cards = modules.get(active).cards;
+    const title = cards[n].querySelector("h3").textContent;
+    quickPager.querySelector("output").textContent = `${n+1} / ${cards.length}`;
+    quickPager.querySelector(".seek-title").textContent = title;
+    seek.setAttribute("aria-valuetext", `第 ${n+1} 张，共 ${cards.length} 张。${title}`);
+    seek.style.setProperty("--progress", `${cards.length > 1 ? n / (cards.length - 1) * 100 : 0}%`);
+  }
+  // Preview while dragging; mount media and write history only after release.
+  seek.oninput = () => previewPage(Number(seek.value)-1);
+  seek.onchange = () => {
+    const n = Number(seek.value)-1;
+    if (n !== index) go(active,n,false);
+  };
   const icons = {
     "upper-limb":'<path d="M7.5 12.5V6.8a1.3 1.3 0 0 1 2.6 0v4.1-6.2a1.3 1.3 0 0 1 2.6 0v6-5a1.3 1.3 0 0 1 2.6 0v5.4-3.8a1.3 1.3 0 0 1 2.6 0v6.4c0 4-2.4 6.5-6 6.5-2.2 0-3.5-.9-5-2.9l-3-4.2a1.45 1.45 0 0 1 2.2-1.8l2.3 2.1"/>',
     "lower-limb":'<circle cx="14" cy="4" r="1.6"/><path d="m6 12 3-1 3-4 3 4 3 1m-6-4-1 6 4 3 2 4m-6-7-2 4-4 3"/>',
@@ -134,7 +152,7 @@
     active = id; index = n; memory.set(id,n);
     const card = m.cards[n];
     player(card); m.container.replaceChildren(card); m.section.hidden = false;
-    if (pager.parentElement !== m.section) m.container.before(pager);
+    if (pager.parentElement !== m.section) m.container.before(pager,quickPager);
     const heading=card.querySelector("h3");
     if (!card.querySelector(".card-head")) {
       const head=document.createElement("header");head.className="card-head";
@@ -143,6 +161,9 @@
       card.prepend(head);head.append(badge,card.querySelector("small"),heading);
     }
     pager.querySelector(".position").textContent=`${n+1} / ${m.cards.length}`;
+    seek.max = String(m.cards.length); seek.value = String(n+1);
+    quickPager.hidden = m.cards.length < 2;
+    previewPage(n);
     if (old && !matchMedia("(prefers-reduced-motion: reduce)").matches)
       card.animate?.([{transform:`translateX(${direction*26}px)`,opacity:.65},{transform:"none",opacity:1}],{duration:195,easing:"ease-out"});
     document.title=`${heading.textContent} · 康复百科`;
@@ -162,11 +183,11 @@
       }
     }
   }
-  function go(id,n) {
+  function go(id,n,align = true) {
     if (n < 0 || n >= modules.get(id).cards.length) return;
     const hash = `#${id}${n ? "/"+(n+1) : ""}`;
     if (location.hash !== hash) history.pushState(null,"",hash);
-    show(id,n,true);
+    show(id,n,align);
   }
   function route(initial) {
     const [id,num] = location.hash.slice(1).split("/");
