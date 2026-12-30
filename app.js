@@ -131,7 +131,7 @@ function stageMedia(item, key) {
   return { ...item, label: "术前预康复 · 获准近端肌力训练后", permission: `${preopHipNotes[Number(item.id.split("-")[1])]} 疼痛、肿胀或不稳加重时停止并复核。` };
 }
 function mediaMarkup(item) {
-  const url = `./resources/media/${encodeURIComponent(item.file)}`;
+  const url = `../resources/media/${encodeURIComponent(item.file)}`;
   const visual = item.type === "video"
     ? `<div class="media-player"><video controls playsinline webkit-playsinline muted preload="metadata" aria-label="${item.title}原始示范"><source src="${url}" type="video/mp4">浏览器不支持视频，请使用下方链接打开。</video></div>`
     : `<a class="media-image-link" href="${url}" target="_blank" rel="noopener noreferrer" aria-label="查看${item.title}原始大图（新窗口）"><img src="${url}" alt="${item.alt}" loading="lazy" width="716" height="1274"></a>`;
@@ -313,6 +313,23 @@ function selectStage(key, focus = false) {
   }).join("");
   const featured = media.filter(item => content.featured.includes(item.group));
   document.querySelector("#basic-media").innerHTML = featured.map(item => mediaMarkup(stageMedia(item, key))).join("");
+  const primary = [...document.querySelectorAll("#featured-exercises > article, #basic-media > figure")];
+  const pager = document.querySelector("#ankle-pager");
+  const back = pager.querySelector("[data-prev]"), forward = pager.querySelector("[data-next]");
+  let position = 0;
+  function turn(i) {
+    if (i < 0 || i >= primary.length) return;
+    primary[position]?.querySelectorAll("video").forEach(pauseVideo);
+    position = i;
+    primary.forEach((card,j) => card.hidden = j !== i);
+    back.disabled = i === 0; forward.disabled = i === primary.length-1;
+    pager.querySelector("output").textContent = `${i+1} / ${primary.length}`;
+    scheduleVideoFocus();
+  }
+  pager.hidden = primary.length < 2;
+  back.onclick = () => turn(position-1);
+  forward.onclick = () => turn(position+1);
+  turn(0);
   document.querySelector("#preop-preparation").hidden = key !== "preop";
   document.querySelector(".media-heading").hidden = !featured.length;
   document.querySelector(".practice-footnote").hidden = !featured.length && !content.exercises.length;
