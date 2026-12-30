@@ -1,0 +1,11 @@
+{
+  "engine": "chrome",
+  "layouts": 112,
+  "date_boundaries": 12,
+  "date_cancel_persistence": true,
+  "stage_card_memory": true,
+  "keyboard_dialog_focus": true,
+  "font_200_percent": true,
+  "video_pause_on_turn": true,
+  "page_errors": []
+}

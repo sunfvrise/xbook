@@ -3,45 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f6f0">
+  <meta name="theme-color" content="#f5f6f8">
   <meta name="description" content="踝关节外侧韧带修复或重建术后的患者康复阅读指南。了解阶段目标、居家练习步骤与需要就医的信号。">
   <title>踝关节术后康复指南 · 康复百科</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../styles.css">
-  <style>
-    #ankle-pager{display:flex;align-items:center;gap:16px;margin:16px 0}
-    #ankle-pager button{min-height:44px;padding:8px 15px;border:1px solid var(--line);border-radius:8px;background:var(--white);font:inherit}
-    #ankle-pager button:disabled{opacity:.5}#basic-media{grid-template-columns:minmax(0,1fr)}
-  </style>
   <script src="../app.js" defer></script>
   <script src="../offline.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
   <header class="header">
-    <a class="brand" href="../index.html" aria-label="返回全部主题"><span class="brand-mark" aria-hidden="true">↖</span>全部主题<span class="brand-note">康复生活指南</span></a>
-    <nav aria-label="主导航"><a href="#stages">康复阶段</a><a href="#practice">居家练习</a><a href="#care">身体反馈</a></nav>
-    <button class="date-status" id="edit-date" aria-haspopup="dialog"><span id="date-status-label">确认手术日期</span><small id="date-status-detail">设置后定位阅读阶段 · 修改 ↗</small></button>
+    <a class="brand" href="../index.html" aria-label="返回全部主题">‹ 全部主题</a>
+    <label class="text-control">字号<select id="text-size" aria-label="阅读字号"><option value="1">标准</option><option value="1.25">大字</option><option value="1.5">更大</option><option value="2">最大</option></select></label>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> 踝关节外侧韧带修复 / 重建术后</p>
-        <h1 id="hero-title">一步一步，<br>重新<span class="title-accent">走稳。</span></h1>
-        <p class="hero-description">恢复不需要赶进度。了解这一阶段的目标，<br class="desktop-break">在允许的范围内练习，把每一步走得更安心。</p>
-        <div class="hero-actions"><a class="button" href="#stages">了解我的康复阶段 <span aria-hidden="true">↗</span></a><span class="subtle">从保护开始，以身体反馈为准</span></div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-topline"><span>RECOVERY, AT YOUR PACE</span><span>01 — 03</span></div>
-        <div class="path-art"><span class="path-line"></span><span class="stone stone-one"></span><span class="stone stone-two"></span><span class="stone stone-three"></span><span class="stone stone-four"></span><span class="leaf leaf-one"></span><span class="leaf leaf-two"></span></div>
-        <div class="art-caption"><span>保护 · 恢复 · 走稳</span><span>给身体一点时间</span></div>
+        <h1 id="hero-title">踝关节康复</h1>
+        <p class="hero-description">外侧韧带修复 / 重建 · 一步一步，重新走稳。</p>
       </div>
     </section>
-    <aside class="scope"><span class="small-icon" aria-hidden="true">i</span><p><strong>先确认这份指南适合你。</strong>适用于慢性外侧踝不稳的韧带解剖修复或重建；同期软骨、踝关节炎手术，以及骨折、跟腱手术和普通扭伤不直接适用。<strong>你的手术医嘱优先。</strong></p></aside>
+    <aside class="scope"><p><strong>先确认适用范围 · 医嘱优先</strong>适用于慢性外侧踝不稳的韧带解剖修复或重建；同期软骨、踝关节炎手术，以及骨折、跟腱手术和普通扭伤不直接适用。</p></aside>
+    <a class="urgent-link" href="#urgent-heading">肿痛、伤口或足趾异常？查看就医信号 <span aria-hidden="true">›</span></a>
+    <button class="date-status" id="edit-date" aria-haspopup="dialog"><span class="eyebrow">我的手术日期</span><span id="date-status-label">确认手术日期</span><small id="date-status-detail">设置后定位阅读阶段 · 点击设置 ›</small></button>
+    <nav class="section-nav" aria-label="阅读导航"><a href="#stages">康复阶段</a><a href="#practice">动作示范</a><a href="#care">身体反馈</a></nav>
 
     <section class="section stages" id="stages" aria-labelledby="stage-heading">
-      <div class="section-heading"><div><p class="eyebrow">01 / 找到这一阶段</p><h2 id="stage-heading">看目标，也看身体的准备。</h2></div><p class="section-note">术后周数是阅读线索。<br>到达某一天，并不代表可以自动进阶。</p></div>
+      <div class="section-heading"><h2 id="stage-heading">选择阅读阶段</h2><p class="section-note">周数仅供定位，进阶需要团队确认。</p></div>
       <div class="stage-location"><p id="date-result" role="status" aria-live="polite">确认手术日期后定位阅读阶段，也可点击下方自由浏览。</p><button class="text-button" id="recommended-stage" hidden>回到建议阅读阶段 ↓</button></div>
+      <p class="stage-hint">左右滑动查看全部阶段，也可用键盘方向键选择。</p>
       <div class="stage-tabs" role="tablist" aria-label="康复阶段">
         <button id="tab-preop" role="tab" aria-selected="false" aria-controls="stage-panel" tabindex="-1" data-stage="preop"><span>00</span><strong>术前准备</strong><small>手术前 · 预康复</small></button>
         <button id="tab-protect" role="tab" aria-selected="true" aria-controls="stage-panel" tabindex="0" data-stage="protect"><span>01</span><strong>先保护好</strong><small>术后 0–14 天</small></button>
@@ -62,23 +53,24 @@
     <section class="section practice" id="practice" aria-labelledby="practice-heading">
       <div class="section-heading"><div><p class="eyebrow">02 / 把动作做清楚</p><h2 id="practice-heading">先学一个，再慢慢练好。</h2></div><p class="section-note">先取得相应动作许可。<br>次数与时长由你的康复团队安排。</p></div>
       <p class="practice-context" id="practice-context" role="status"></p>
-      <div class="preop-preparation" id="preop-preparation" hidden>
+      <details id="preop-preparation" class="preparation" hidden><summary>术前生活准备 · 恢复计划、冷敷与助行器具</summary><div class="preop-preparation">
         <article><h3>先了解恢复计划</h3><p>与手术团队确认固定、负重限制、复诊及康复安排，提前了解术后即刻保护的重要性。循序渐进，准备好支持你的人和安全的居家环境。</p></article>
         <article><h3>学习冷敷方法</h3><p>请团队示教专用冷敷袋的使用、皮肤保护和观察方法；原文不建议使用矿泉水瓶或食品保鲜袋，以免冷冻不均造成冻伤。是否冷敷、时长与频次按团队要求。</p></article>
         <article><h3>提前练习助行器具</h3><p>请专业人员调整拐杖或助行器高度，并示教转移、行走及充气靴穿戴。拐杖由手承重，避免压迫腋窝；检查橡皮垫和螺丝，保持地面干燥、通道通畅，首次练习有人保护。使用器具不等于获准患侧负重。</p></article>
-      </div>
-      <p class="playback-hint">视频聚焦到视野中心时静音播放，离开自动暂停。可用播放控件暂停、开启声音或全屏查看。</p>
-      <nav id="ankle-pager" aria-label="本阶段动作翻页" hidden><button type="button" data-prev>← 上一张</button><output></output><button type="button" data-next>下一张 →</button></nav>
+      </div></details>
+      <p class="playback-hint">视频在视野中心时静音播放。可暂停、开启声音或全屏。</p>
+      <div id="ankle-reader">
+      <nav id="ankle-pager" aria-label="本阶段动作翻页" hidden><button type="button" data-prev>← 上一张</button><div class="position"><output aria-live="polite"></output><small>也可左右滑动</small></div><button type="button" data-next>下一张 →</button></nav>
       <div class="exercise-grid" id="featured-exercises"></div>
-      <p class="practice-footnote">先由康复师确认姿势；不自行添加单脚站立、闭眼或平衡垫。</p>
-      <div class="media-heading"><h3>本阶段资料 · 看图与视频</h3><p>先阅读适用条件。视频进入视野中心时静音播放，离开自动暂停；可手动播放、开启声音或全屏查看。</p></div>
       <div class="media-grid" id="basic-media"></div>
+      </div>
+      <p class="practice-footnote">先由康复师确认姿势；不自行添加单脚站立、闭眼或平衡垫。</p>
       <details class="media-library"><summary>本阶段补充示范 · 进阶需另行许可 <span aria-hidden="true">＋</span></summary><p class="media-library-intro">用于与你的康复师讨论动作选择，不是需要依次完成的训练清单。原资料未提供的动作视频，不使用其他动作替代。</p><div id="additional-media"></div></details>
       <p class="media-credit">原始图片与视频：指导赵嘉国，示范张树，拍摄齐秋实 · 北京同仁医院足踝外科中心。保留原图水印；原作者注明免费开放、请勿商用。</p>
     </section>
 
     <section class="section feedback" id="care" aria-labelledby="feedback-heading">
-      <div class="feedback-intro"><p class="eyebrow">03 / 听见身体的反馈</p><h2 id="feedback-heading">练习之后，<br>也照顾好自己。</h2><p>恢复质量比完成数量更重要。<br>今天和次日的反应，都是下一次练习的参考。</p><span class="feedback-line" aria-hidden="true"></span></div>
+      <div class="feedback-intro"><h2 id="feedback-heading">留意身体反馈</h2><p>今天和次日的反应，都是下一次练习的参考。</p></div>
       <div class="feedback-list">
         <article><span class="feedback-number">01</span><div><h3>开始前，核对今天的状态</h3><p>确认动作许可、保护方式与负重限制。出现新近肿痛、伤口异常或站立不稳，先联系治疗团队。</p></div></article>
         <article><span class="feedback-number">02</span><div><h3>练习中，关注姿势与不适</h3><p>疼痛或肿胀增加、动作变形、站立不稳时，停止当次动作。不要为了完成数量硬撑。</p></div></article>
@@ -93,7 +85,7 @@
   <dialog id="date-dialog" aria-labelledby="date-title">
     <div class="dialog-header"><span class="eyebrow">你的康复时间线</span><button id="close-date" aria-label="关闭日期设置">×</button></div>
     <h2 id="date-title">先确认你的手术日期</h2>
-    <p id="date-intro">默认填入今天，请选择实际手术日；尚未手术也可以填写计划日期。之后可在右上角随时修改。</p>
+    <p id="date-intro">默认填入今天，请选择实际手术日；尚未手术也可以填写计划日期。之后可点击页面上方的日期卡修改。</p>
     <form id="date-form"><label for="surgery-date">手术完成日 / 计划手术日</label><input type="date" id="surgery-date" required min="1900-01-01" aria-describedby="date-help date-error"><p id="date-help">仅用于定位阅读资料，动作许可和负重限制仍以医嘱为准。日期只保存在当前浏览器。</p><p id="date-error" role="alert" hidden></p><button class="button dialog-done" type="submit">确认日期，查看阅读阶段 ↓</button></form>
   </dialog>
   <dialog id="exercise-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><span class="eyebrow">居家练习 · 阅读步骤</span><button id="close-dialog" aria-label="关闭动作步骤">×</button></div><div id="dialog-content"></div><button class="button dialog-done" id="dialog-done">我已了解</button></dialog>

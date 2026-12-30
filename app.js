@@ -1,3 +1,16 @@
+const textSize = document.querySelector("#text-size");
+function resizeText(value) {
+  const size = ["1", "1.25", "1.5", "2"].includes(value) ? value : "1";
+  document.documentElement.style.fontSize = `${112.5 * Number(size)}%`;
+  document.documentElement.toggleAttribute("data-large-text", Number(size) >= 1.5);
+  textSize.value = size;
+}
+try { resizeText(localStorage.getItem("xbook-reader-size")); } catch { resizeText("1"); }
+textSize.addEventListener("change", () => {
+  resizeText(textSize.value);
+  try { localStorage.setItem("xbook-reader-size", textSize.value); } catch {}
+  scheduleVideoFocus();
+});
 const stages = {
   preop: {
     label: "术前预康复 / 手术前",
@@ -275,8 +288,36 @@ document.querySelector(".media-library").addEventListener("toggle", event => {
 
 const tabs = [...document.querySelectorAll('[role="tab"]')];
 const panel = document.querySelector("#stage-panel");
+const readingPositions = new Map();
+const reader = document.querySelector("#ankle-reader");
+let turnCard = () => {};
+let swipeStart;
+const interactiveTarget = "a,button,input,select,textarea,summary,video,audio,[contenteditable]";
+reader.addEventListener("keydown", event => {
+  if (event.target.closest(interactiveTarget) || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    turnCard(event.key === "ArrowRight" ? 1 : -1);
+  }
+});
+reader.addEventListener("pointerdown", event => {
+  swipeStart = null;
+  if (!event.isPrimary || event.pointerType !== "touch" || event.target.closest(interactiveTarget)) return;
+  if (event.clientX < 24 || event.clientX > innerWidth - 24) return;
+  swipeStart = { x: event.clientX, y: event.clientY, id: event.pointerId };
+}, { passive: true });
+reader.addEventListener("pointerup", event => {
+  const start = swipeStart;
+  swipeStart = null;
+  if (!start || start.id !== event.pointerId) return;
+  const dx = event.clientX - start.x, dy = event.clientY - start.y;
+  if (Math.abs(dx) >= 55 && Math.abs(dy) < Math.abs(dx) * .5) turnCard(dx < 0 ? 1 : -1);
+}, { passive: true });
+reader.addEventListener("pointercancel", () => { swipeStart = null; });
 function selectStage(key, focus = false) {
   const stage = stages[key];
+  turnCard = () => {};
+  swipeStart = null;
   pauseAllVideos();
   videoObserver?.disconnect();
   if (document.querySelector("#exercise-dialog").open) document.querySelector("#exercise-dialog").close();
@@ -303,13 +344,13 @@ function selectStage(key, focus = false) {
     return;
   }
   panel.setAttribute("aria-labelledby", `tab-${key}`);
-  panel.innerHTML = `<div><span class="stage-label">${stage.label}</span><h3>${stage.title}</h3><p>${stage.description}</p></div><div class="stage-goals"><h4>这一阶段，记住三件事</h4><ul>${stage.goals.map(goal => `<li>${goal}</li>`).join("")}</ul><p class="stage-boundary">${stage.boundary}</p></div>`;
+  panel.innerHTML = `<span class="stage-label">${stage.label}</span><h3>${stage.title}</h3><p>${stage.description}</p><p class="stage-boundary">${stage.boundary}</p><details class="stage-goals"><summary>查看本阶段的三个目标</summary><ul>${stage.goals.map(goal => `<li>${goal}</li>`).join("")}</ul></details><a class="stage-practice-link" href="#practice">${stageContent[key].exercises.length || stageContent[key].featured.length ? "查看本阶段动作示范" : "查看本阶段安排"} ↓</a>`;
   const content = stageContent[key];
   document.querySelector("#practice-heading").textContent = content.heading;
   document.querySelector("#practice-context").textContent = `${stage.label}。${content.note}`;
   document.querySelector("#featured-exercises").innerHTML = content.exercises.map(exerciseKey => {
     const exercise = exercises[exerciseKey];
-    return `<article class="exercise-feature"><div class="exercise-instructions"><span class="stage-label">重点动作 · ${stage.label}</span><h3>${exercise.title}</h3><p class="permission">${exercise.permission}</p><ol class="steps">${exercise.steps.map(step => `<li>${step}</li>`).join("")}</ol><p class="dialog-note">${exercise.note}</p><button class="card-button" data-exercise="${exerciseKey}">聚焦查看动作与示范 <span aria-hidden="true">↗</span></button></div><div class="exercise-media">${media.filter(item => item.exercise === exerciseKey).map(mediaMarkup).join("")}</div></article>`;
+    return `<article class="exercise-feature"><div class="exercise-instructions"><span class="stage-label">重点动作 · ${stage.label}</span><h3 tabindex="-1">${exercise.title}</h3><p class="permission">${exercise.permission}</p><ol class="steps">${exercise.steps.map(step => `<li>${step}</li>`).join("")}</ol><p class="dialog-note">${exercise.note}</p><button class="card-button" data-exercise="${exerciseKey}">放大查看动作与示范 <span aria-hidden="true">↗</span></button></div><div class="exercise-media">${media.filter(item => item.exercise === exerciseKey).map(mediaMarkup).join("")}</div></article>`;
   }).join("");
   const featured = media.filter(item => content.featured.includes(item.group));
   document.querySelector("#basic-media").innerHTML = featured.map(item => mediaMarkup(stageMedia(item, key))).join("");
@@ -317,21 +358,29 @@ function selectStage(key, focus = false) {
   const pager = document.querySelector("#ankle-pager");
   const back = pager.querySelector("[data-prev]"), forward = pager.querySelector("[data-next]");
   let position = 0;
-  function turn(i) {
+  function turn(i, navigate = false) {
     if (i < 0 || i >= primary.length) return;
     primary[position]?.querySelectorAll("video").forEach(pauseVideo);
+    const focusedCard = primary[position]?.contains(document.activeElement);
     position = i;
+    readingPositions.set(key, i);
     primary.forEach((card,j) => card.hidden = j !== i);
     back.disabled = i === 0; forward.disabled = i === primary.length-1;
     pager.querySelector("output").textContent = `${i+1} / ${primary.length}`;
+    const title = primary[i].querySelector("h3,h4");
+    title.tabIndex = -1;
+    if (navigate) {
+      if (focusedCard || document.activeElement?.disabled) title.focus({ preventScroll: true });
+      pager.scrollIntoView({ block: "start", behavior: "instant" });
+    }
     scheduleVideoFocus();
   }
   pager.hidden = primary.length < 2;
-  back.onclick = () => turn(position-1);
-  forward.onclick = () => turn(position+1);
-  turn(0);
+  turnCard = delta => turn(position + delta, true);
+  back.onclick = () => turnCard(-1);
+  forward.onclick = () => turnCard(1);
+  turn(Math.min(readingPositions.get(key) || 0, primary.length - 1));
   document.querySelector("#preop-preparation").hidden = key !== "preop";
-  document.querySelector(".media-heading").hidden = !featured.length;
   document.querySelector(".practice-footnote").hidden = !featured.length && !content.exercises.length;
   const library = document.querySelector(".media-library");
   library.open = false;
@@ -344,7 +393,6 @@ function selectStage(key, focus = false) {
 tabs.forEach((tab, index) => {
   tab.addEventListener("click", () => {
     selectStage(tab.dataset.stage);
-    document.querySelector("#stage-panel").scrollIntoView({ block: "start" });
   });
   tab.addEventListener("keydown", event => {
     let next;
@@ -400,23 +448,23 @@ function refreshDate(jump = false) {
   recommendedStage = null;
   if (!chosen) {
     selectStage(null);
-    dateResult.textContent = "请在右上角确认手术日期，或点击阶段自由浏览资料。";
+    dateResult.textContent = "可设置手术日期定位，也可选择下方阶段直接阅读。";
     return;
   }
   const days = calendarDay(now) - calendarDay(chosen);
   const count = Math.abs(days);
-  document.querySelector("#date-status-label").textContent = days < 0 ? `距手术还有 ${count} 天` : `手术已结束 ${days} 天`;
-  document.querySelector("#date-status-detail").textContent = `${Math.floor(count / 7)} 周 ${count % 7} 天 · ${confirmedDate} · 修改 ↗`;
+  document.querySelector("#date-status-label").textContent = days < 0 ? `距手术还有 ${count} 天` : `术后第 ${days} 天`;
+  document.querySelector("#date-status-detail").textContent = `${confirmedDate} · ${Math.floor(count / 7)} 周 ${count % 7} 天 · 修改 ›`;
   if (days < 0) {
     recommendedStage = "preop";
     selectStage(recommendedStage);
-    dateResult.textContent = `计划手术日 ${confirmedDate}，还有 ${count} 天（${Math.floor(count / 7)} 周 ${count % 7} 天）。${storageNotice}`;
+    dateResult.textContent = `按日期定位：术前准备。${dateStorageAvailable ? "日期不代表动作许可。" : storageNotice}`;
     if (jump) showCurrentStage();
     return;
   }
   recommendedStage = days < 14 ? "protect" : days < 42 ? "restore" : days < 56 ? "balance" : days < 84 ? "late" : days < 112 ? "sport" : "competition";
   selectStage(recommendedStage);
-  dateResult.textContent = `按本机今天（${localDateString(now)}）计算：距手术 ${days} 天，已过 ${Math.floor(days / 7)} 周 ${days % 7} 天。${storageNotice}已定位阅读章节，不能据此取得练习许可。`;
+  dateResult.textContent = `按日期定位：${stages[recommendedStage].label}。${dateStorageAvailable ? "动作与负重仍需团队确认。" : storageNotice}`;
   if (jump) showCurrentStage();
 }
 dateInput.value = localDateString(new Date());

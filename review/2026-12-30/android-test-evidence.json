@@ -1,0 +1,360 @@
+[
+  {
+    "test": "device",
+    "observed": {
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36",
+      "width": 360,
+      "height": 744,
+      "dpr": 3,
+      "serviceWorker": true
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "real_horizontal_swipe_and_pager_fix",
+    "observed": {
+      "before": "1 / 68",
+      "after": "2 / 68",
+      "topicBottom": 66.97395896911621,
+      "pagerTop": 66.97396087646484,
+      "scrollY": 257.3333435058594
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "real_vertical_scroll",
+    "observed": {
+      "position": "2 / 68",
+      "beforeY": 257.3333435058594,
+      "afterY": 466.3333435058594
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "phone_topic_click_and_memory",
+    "observed": {
+      "returned": "2 / 68",
+      "topicBottom": 75.97395896911621,
+      "pagerTop": 75.97396087646484
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "four_font_sizes_and_persistence",
+    "observed": [
+      {
+        "size": "1",
+        "width": 360,
+        "overflow": false,
+        "font": 18,
+        "clipped": 0
+      },
+      {
+        "size": "1.25",
+        "width": 360,
+        "overflow": false,
+        "font": 22.5,
+        "clipped": 0
+      },
+      {
+        "size": "1.5",
+        "width": 360,
+        "overflow": false,
+        "font": 27,
+        "clipped": 0
+      },
+      {
+        "size": "2",
+        "width": 360,
+        "overflow": false,
+        "font": 36,
+        "clipped": 0
+      }
+    ],
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "video_playback_and_captions",
+    "observed": [
+      {
+        "tag": "VIDEO",
+        "paused": false,
+        "time": 1.021926,
+        "duration": 20,
+        "rate": 1,
+        "ready": 4,
+        "error": null,
+        "captions": [
+          {
+            "mode": "showing",
+            "cues": 3
+          }
+        ]
+      },
+      {
+        "tag": "AUDIO",
+        "paused": true,
+        "time": 0,
+        "duration": null,
+        "rate": 1,
+        "ready": 0,
+        "error": null,
+        "captions": []
+      }
+    ],
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "audio_playback_speed_and_exclusion",
+    "observed": [
+      {
+        "tag": "VIDEO",
+        "paused": true,
+        "time": 20,
+        "duration": 20,
+        "rate": 0.75,
+        "ready": 4,
+        "error": null,
+        "captions": [
+          {
+            "mode": "showing",
+            "cues": 3
+          }
+        ]
+      },
+      {
+        "tag": "AUDIO",
+        "paused": false,
+        "time": 1.021327,
+        "duration": 16.292608,
+        "rate": 0.75,
+        "ready": 4,
+        "error": null,
+        "captions": []
+      }
+    ],
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "media_controls_dont_flip_card",
+    "observed": {
+      "position": "1 / 120",
+      "transcriptOpen": true
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "card_change_pauses_media",
+    "observed": [
+      {
+        "tag": "VIDEO",
+        "paused": true,
+        "time": 20,
+        "duration": 20,
+        "rate": 0.75,
+        "ready": 4,
+        "error": null,
+        "captions": [
+          {
+            "mode": "showing",
+            "cues": 3
+          }
+        ]
+      },
+      {
+        "tag": "AUDIO",
+        "paused": true,
+        "time": 1.134413,
+        "duration": 16.292608,
+        "rate": 0.75,
+        "ready": 4,
+        "error": null,
+        "captions": []
+      }
+    ],
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "offline_reload_and_cached_video",
+    "observed": {
+      "route": "http://localhost:38100/stroke/#speech",
+      "media": [
+        {
+          "tag": "VIDEO",
+          "paused": false,
+          "time": 1.014264,
+          "duration": 20,
+          "rate": 1,
+          "ready": 4,
+          "error": null,
+          "captions": [
+            {
+              "mode": "showing",
+              "cues": 3
+            }
+          ]
+        },
+        {
+          "tag": "AUDIO",
+          "paused": true,
+          "time": 0,
+          "duration": null,
+          "rate": 1,
+          "ready": 0,
+          "error": null,
+          "captions": []
+        }
+      ],
+      "reverseRemoved": true,
+      "httpCacheDisabled": true
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "foreground_resume",
+    "observed": {
+      "route": "http://localhost:38100/stroke/#mood",
+      "position": "1 / 68"
+    },
+    "note": "初步DOM观察不足以证明前台恢复；以same_page_background_foreground的实际切换及翻页结果为准。",
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "emergency_link_inspection",
+    "observed": {
+      "target": "tel:120",
+      "text": "急救 120",
+      "dialed": false
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "visible_review_page",
+    "observed": {
+      "url": "http://localhost:38100/stroke/#mood",
+      "visibility": "visible"
+    },
+    "note": "该浏览器会将多个标签页同时报告为visible，此字段不能单独证明操作标签页。",
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "visible_review_page",
+    "observed": {
+      "url": "http://localhost:38100/stroke/#upper-limb",
+      "visibility": "visible"
+    },
+    "note": "该浏览器会将多个标签页同时报告为visible，此字段不能单独证明操作标签页。",
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "four_topics_and_first_boundary",
+    "observed": {
+      "upper-limb": "2 / 68",
+      "lower-limb": "2 / 44",
+      "speech": "2 / 120",
+      "mood": "2 / 68"
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "android_back_button",
+    "observed": {
+      "url": "http://localhost:38100/stroke/#upper-limb/2",
+      "position": "2 / 68"
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "android_edge_back",
+    "observed": {
+      "url": "http://localhost:38100/stroke/#upper-limb/2",
+      "position": "2 / 68"
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "last_card_boundaries",
+    "observed": {
+      "upper-limb": "68 / 68",
+      "lower-limb": "44 / 44",
+      "speech": "120 / 120",
+      "mood": "68 / 68"
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "landscape_limitation",
+    "observed": {
+      "requested": "wm user-rotation lock 1",
+      "viewport": {
+        "width": 360,
+        "height": 744
+      },
+      "restored": "lock 0",
+      "passed": false
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "active_media_exclusion",
+    "observed": {
+      "videoBefore": {
+        "paused": false,
+        "time": 1.081092
+      },
+      "videoAfter": {
+        "paused": true,
+        "time": 1.136097
+      }
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "audio_pause",
+    "observed": {
+      "paused": true,
+      "time": 0.166421
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "video_seek_and_gesture_isolation",
+    "observed": {
+      "before": 1.317415,
+      "after": 14.70375,
+      "seekVerified": true,
+      "position": "1 / 120"
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "offline_audio",
+    "observed": {
+      "time": 1.029894,
+      "duration": 16.292608,
+      "paused": false,
+      "error": null
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "same_page_background_foreground",
+    "observed": {
+      "backgroundConfirmed": true,
+      "before": "http://localhost:38100/stroke/#mood",
+      "after": "http://localhost:38100/stroke/#mood/2",
+      "nextControlWorks": true
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  },
+  {
+    "test": "lock_wake_swipe_resume",
+    "observed": {
+      "lockedObserved": false,
+      "unlockedObserved": true,
+      "position": "3 / 68",
+      "nextControlWorks": true
+    },
+    "source_version": "2026-12-30-1bff4b0259a6"
+  }
+]

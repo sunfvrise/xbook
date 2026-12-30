@@ -3,6 +3,7 @@
 Requires Python, Pillow, espeakng-loader, imageio-ffmpeg and a Chinese font.
 Set XBOOK_FONT to override the macOS default. No remote voice service.
 """
+import argparse
 import ctypes as c
 import json
 import os
@@ -49,6 +50,13 @@ dialogues = json.dumps(rows,ensure_ascii=False)
 (ROOT/"stroke/dialogues.js").write_text("// Generated from dialogues.json\nconst dialogues = "+dialogues+";\n")
 for key, title, _, labels, lines in json.loads(dialogues):
     LESSONS[key] = (title, labels, [(line, line, -1) for line in lines])
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("lessons", nargs="*", help="Only rebuild these lesson IDs; omit to rebuild all.")
+selected = parser.parse_args().lessons
+if any(key not in LESSONS for key in selected):
+    parser.error("Unknown lesson ID")
+if selected:
+    LESSONS = {key: LESSONS[key] for key in selected}
 engine = espeakng_loader.load_library()
 data = espeakng_loader.get_data_path().encode()
 rate = engine.espeak_Initialize(2, 0, data, 0)

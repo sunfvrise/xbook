@@ -6,38 +6,38 @@ self.ASSETS = {
     "core": true
   },
   "ankle/index.html": {
-    "size": 13713,
-    "rev": "1cc485c67e96db6aa9685241e37357cdb33c8d7f70643e6512b05b73bf100895",
+    "size": 12448,
+    "rev": "16f7dee56e79beea904c07b6c6a96e336c4161b84fccfcdb8a64baa466d6943d",
     "core": true
   },
   "stroke/index.html": {
-    "size": 11468,
-    "rev": "d4ca43948b4f64aab3cb53e4ac92304436a106c875eec7670435ee033f8c9c16",
+    "size": 15136,
+    "rev": "ce91bf3acddd22b8411776ed65ffcf75211a1266fbdb29d07d6a08d61177193a",
     "core": true
   },
   "stroke/speech.js": {
-    "size": 9603,
-    "rev": "9195a26b13096054c33ac70e24ba18129e1b97c7132e3a3a55e55241971a79b7",
+    "size": 12709,
+    "rev": "d2b53ed0d1eafd17fc534efc0023e46470ec81f0abd399fa868bcbc7da7a9348",
     "core": true
   },
   "stroke/extra.js": {
-    "size": 4381,
-    "rev": "c91d0e4301be2e1e579e1d3aa07adbf30c0c8fcf7d7dc9130d8c7ba327fac6c0",
+    "size": 4435,
+    "rev": "4a4cf2b077bcf510be6a1e5980c92eef308e7d03cdb550313a1085532378c475",
     "core": true
   },
   "stroke/life-cases.js": {
-    "size": 27555,
-    "rev": "2765832f4324dfb253866272a302ab5f60f7e8fc9d6203178fe85dd17ca43de0",
+    "size": 27777,
+    "rev": "3e2df85dde482992fd28414bb639df725b12a8e9b43998128d0e1f17357efb0a",
     "core": true
   },
   "stroke/dialogues.js": {
     "size": 26911,
-    "rev": "9272053a7217db946dddb62bb312aa6c878d802ba29d3d411e2567b9f6a3d445",
+    "rev": "0b65dfd82520e255146cf5b1abbfc34a1cc8958bef64958598886e041000534c",
     "core": true
   },
   "stroke/reader.css": {
-    "size": 3993,
-    "rev": "118dc8c84b1d4c7cad5f2caf53a844a322ea6615ee7f418bbcc31bedd67c0eb4",
+    "size": 5918,
+    "rev": "dc93c614b242a1b8f048d68291b203bfcbc31de50484686de49072a6aa473e70",
     "core": true
   },
   "guide.css": {
@@ -46,13 +46,13 @@ self.ASSETS = {
     "core": true
   },
   "styles.css": {
-    "size": 22529,
-    "rev": "5f5cfcf2de7d4c2db8fc86863c764388e0122905efe6160a812b17668ba15553",
+    "size": 12824,
+    "rev": "c32017b6a938fb6ff92f9843b1a5a6653c905ea5a59fb4e63d3008900d9101e3",
     "core": true
   },
   "app.js": {
-    "size": 35097,
-    "rev": "825599e0b89f1dbe9c2823b458991f91528eabb1c0ad52fd1f438a5608342f02",
+    "size": 37518,
+    "rev": "858fbf0b208f93460425360fba71b2b0bfe010f6f2371368abc476239a11f84b",
     "core": true
   },
   "offline.js": {
@@ -641,18 +641,18 @@ self.ASSETS = {
     "core": false
   },
   "resources/speech/scene-015.m4a": {
-    "size": 92584,
-    "rev": "a037292d4da6ffb39e61a0fe33d46f4cf5157f6f8207c7801631dab326d1078a",
+    "size": 95308,
+    "rev": "c21d14549c37c129699b64f87bf7bd380e06ae0c93f7420492126bae4a5ca438",
     "core": false
   },
   "resources/speech/scene-015.mp4": {
-    "size": 152604,
-    "rev": "4e461b00ba0d0428ed66e4fa0d6509d5df55c04477e41b9f26904fca60cff3c4",
+    "size": 154870,
+    "rev": "f8786abcc306de26de8e2bb41c4c4e189afd638b2427f1a432c882ffc311b761",
     "core": false
   },
   "resources/speech/scene-015.vtt": {
     "size": 178,
-    "rev": "ccf13801b50c0563a0123a6fc9e8aedc31d457c6a122c61aa10e191d4c159559",
+    "rev": "57ffaee6c660d02d167d070f10f3d8f56d5ef5dda9f267b3cff44a0ee1f47353",
     "core": false
   },
   "resources/speech/scene-016.m4a": {

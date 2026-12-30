@@ -2,6 +2,18 @@
   const nav = document.querySelector("#topics");
   const modules = new Map();
   const memory = new Map();
+  const textSize = document.querySelector("#text-size");
+  function resizeText(value) {
+    const size = ["1","1.25","1.5","2"].includes(value) ? value : "1";
+    document.documentElement.style.fontSize = `${112.5 * Number(size)}%`;
+    document.documentElement.toggleAttribute("data-large-text", Number(size) >= 1.5);
+    textSize.value = size;
+  }
+  try { resizeText(localStorage.getItem("xbook-reader-size")); } catch { resizeText("1"); }
+  textSize.onchange = () => {
+    resizeText(textSize.value);
+    try { localStorage.setItem("xbook-reader-size", textSize.value); } catch {}
+  };
   let active, index;
   function element(tag, text, parent) {
     const el = document.createElement(tag);
@@ -43,6 +55,39 @@
       reference(card,id === "mood" ? "mood" : "movement","训练类别依据 · 本站生活示例");
     }
     const cards = [...section.querySelectorAll(".card")];
+    for (const card of cards) {
+      const source = id === "upper-limb" ? "shoulder" : id === "lower-limb" ? "falls" : id === "speech" ? "communication" : null;
+      if (source) {
+        const ref = card.querySelector(".ref");
+        ref.append(document.createTextNode(" · "));
+        element("a", id === "upper-limb" ? "肩部保护" : id === "lower-limb" ? "防跌与复评" : "支持性沟通", ref).href = `#${source}-source`;
+      }
+      if (card.querySelector("h3").textContent === "把身体累和心里烦分开说")
+        card.querySelector(".ref a").href = "#fatigue-source";
+      if (id === "upper-limb" || id === "lower-limb") {
+        const intro = card.querySelector(":scope > p");
+        intro.classList.add("prerequisite");
+        const label = document.createElement("b");
+        label.textContent = "开始前";
+        intro.prepend(label);
+      }
+      if (id === "speech") {
+        const tip = document.createElement("p");
+        tip.className = "practice-tip";
+        tip.textContent = "可以说、写或指认。一次一句，等对方回应；累了就停。";
+        card.querySelector(".player").before(tip);
+        const note = document.createElement("p");
+        note.className = "note";
+        note.textContent = card.dataset.lesson === "pain"
+          ? "真的出现肩痛加重时，停止动作并联系团队复核；突然脸歪、单侧无力或言语变化，立即呼救。"
+          : card.dataset.lesson === "scene-007"
+          ? "这段只演示如何表达时间。真实出现突发症状时立即呼救，不等到复诊再说。"
+          : card.dataset.lesson === "scene-015"
+          ? "这段只适用于已知的镜片污渍。新出现视力变化请就医；突发看不清或重影，立即呼救。"
+          : "这些是沟通示范，可随时暂停。持续比平时困难，请言语治疗师复评；突发言语变化立即呼救。";
+        card.querySelector(".ref").before(note);
+      }
+    }
     cards.forEach(c => c.remove());
     const intro = section.querySelector(":scope > p");
     const caution = document.createElement("details");
@@ -56,7 +101,7 @@
   }
   const pager = document.createElement("nav");
   pager.className = "pager"; pager.setAttribute("aria-label","案例翻页");
-  pager.innerHTML = `<button type="button" data-prev aria-label="上一张练习">‹</button><span class="position"></span><button type="button" data-next aria-label="下一张练习">›</button>`;
+  pager.innerHTML = `<button type="button" data-prev aria-label="上一张练习">‹ 上一张</button><span class="position"></span><button type="button" data-next aria-label="下一张练习">下一张 ›</button>`;
   const prev = pager.querySelector("[data-prev]"), next = pager.querySelector("[data-next]");
   const icons = {
     "upper-limb":'<path d="M7.5 12.5V6.8a1.3 1.3 0 0 1 2.6 0v4.1-6.2a1.3 1.3 0 0 1 2.6 0v6-5a1.3 1.3 0 0 1 2.6 0v5.4-3.8a1.3 1.3 0 0 1 2.6 0v6.4c0 4-2.4 6.5-6 6.5-2.2 0-3.5-.9-5-2.9l-3-4.2a1.45 1.45 0 0 1 2.2-1.8l2.3 2.1"/>',
@@ -70,7 +115,7 @@
     const host = card.querySelector(".player");
     if (!host || host.childElementCount) return;
     const base = `../resources/speech/${card.dataset.lesson}`;
-    host.innerHTML = `<video controls playsinline preload="none" aria-label="对话示范视频" src="${base}.mp4"><track kind="captions" src="${base}.vtt" srclang="zh" label="中文" default></video>
+    host.innerHTML = `<p class="media-label">听一段示范 <span>合成语音</span></p><video controls playsinline preload="none" aria-label="对话示范视频" src="${base}.mp4"><track kind="captions" src="${base}.vtt" srclang="zh" label="中文" default></video>
       <details><summary>只听音频与调速</summary><audio controls preload="none" aria-label="普通话示范" src="${base}.m4a"></audio><label>播放速度 <select><option value=".75">0.75 倍</option><option value="1" selected>正常</option><option value="1.25">1.25 倍</option></select></label></details>`;
     const media = [...host.querySelectorAll("audio,video")];
     host.querySelector("select").onchange = e => media.forEach(m => m.playbackRate = Number(e.target.value));
@@ -84,12 +129,12 @@
     n = Number.isInteger(n) && n >= 0 && n < m.cards.length ? n : 0;
     const old = modules.get(active);
     old?.container.querySelectorAll("audio,video").forEach(el => el.pause());
-    if (old) { old.container.replaceChildren(); old.section.hidden = true; }
+    if (old && old !== m) { old.container.replaceChildren(); old.section.hidden = true; }
     const direction = active===id && index>n ? -1 : 1;
     active = id; index = n; memory.set(id,n);
     const card = m.cards[n];
     player(card); m.container.replaceChildren(card); m.section.hidden = false;
-    m.container.after(pager);
+    if (pager.parentElement !== m.section) m.container.before(pager);
     const heading=card.querySelector("h3");
     if (!card.querySelector(".card-head")) {
       const head=document.createElement("header");head.className="card-head";
@@ -109,7 +154,12 @@
     window.dispatchEvent(new Event("casechange"));
     if (align) {
       heading.tabIndex=-1;heading.focus({preventScroll:true});
-      if (nav.getBoundingClientRect().top<0 || scrollY>m.section.offsetTop) nav.scrollIntoView({block:"start"});
+      if (pager.getBoundingClientRect().top < nav.getBoundingClientRect().bottom) {
+        // A sticky nav's visual position is not its original document position.
+        // Align the section below it so the pager and new title remain visible.
+        const target = getComputedStyle(nav).position === "sticky" ? m.section : nav;
+        target.scrollIntoView({block:"start"});
+      }
     }
   }
   function go(id,n) {
@@ -131,7 +181,7 @@
   prev.onclick = () => go(active,index-1); next.onclick = () => go(active,index+1);
   window.addEventListener("hashchange",() => route(false));
   document.addEventListener("keydown",e=>{
-    if(e.altKey||e.metaKey||e.ctrlKey||e.target.closest("video,audio,select,input,details"))return;
+    if(e.altKey||e.metaKey||e.ctrlKey||e.target.closest("a,button,video,audio,select,input,textarea,details,[contenteditable]"))return;
     if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go(active,index+(e.key==="ArrowRight"?1:-1));}
   });
   let touch;
@@ -143,7 +193,8 @@
   main.addEventListener("touchstart",e => {
     release();
     const card=e.target.closest(".card");
-    if(e.touches.length===1 && card && !e.target.closest("a,video,audio,button,select,details")) {
+    if(e.touches.length===1 && card && e.touches[0].clientX > 24 &&
+       e.touches[0].clientX < innerWidth-24 && !e.target.closest("a,video,audio,button,select,details")) {
       touch={card,x:e.touches[0].clientX,y:e.touches[0].clientY};
     }
   },{passive:true});
