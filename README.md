@@ -12,7 +12,7 @@ python3 -m http.server 3100 --bind 127.0.0.1
 
 - `index.html` 是主题首页；旧的 `/#stages` 等章节链接会跳到踝关节页。
 - `stroke/index.html`：300 张生活案例（上肢 68、下肢 44、言语 120、情绪 68），不含踝关节主题。打开即显示练习，左右滑卡，也可轻触卡片上方的“上一张 / 下一张”或用键盘方向键翻页。顶部分段切换主题，当前会话内记住各主题位置。字号支持标准、大字、更大、最大（100%–200%），自动记住选择。`/stroke/#speech/4` 等旧链接继续指向原案例。打开言语案例后自动缓存对应的普通话 M4A、MP4 和 WebVTT；未浏览的媒体不做整库下载。内容供本地审阅，公开发布前需完成专业审校。
-- `tools/build_speech.py`：重制原创言语素材的可选工具，依赖写在脚本开头；可传案例 ID 只重制该组，如 `python tools/build_speech.py scene-015`。浏览与部署不依赖 Python 包。
+- `tools/build_speech.py`：重制原创言语素材的可选工具，使用 macOS `say` 的「婷婷」普通话女声，语速设为 150；依赖 Pillow、imageio-ffmpeg 及中文字体。可传案例 ID 只重制该组，如 `python tools/build_speech.py scene-015 --output /tmp/xbook-speech-preview`。每句后保留回应停顿，音频、视频与字幕按新语音的实际时长一起生成。浏览与部署不依赖 macOS 或 Python 包。
 - `sw.js`、`offline.js`：全站资源缓存。为使实际文件和字节账本能在一次事务中提交，统一存入 IndexedDB。按作用域隔离，正文优先，媒体按最近使用时间淘汰；总量不得超过 500,000,000 字节。浏览器自身 HTTP 缓存和数据库管理开销不在此字节数内。浏览器可自行回收站点存储；缓存不可用时仍可在线浏览。
 - 修改页面、脚本或素材后，运行 `python3 tools/build_manifest.py`，将生成的 `offline-assets.js` 随代码发布。Service Worker 检查清单更新，只保存大小及 SHA-256 匹配的完整文件。外链、第三方页面与不完整的视频分段不缓存。清除离线资源不删除踝关节日期。
 

@@ -11,13 +11,13 @@ self.ASSETS = {
     "core": true
   },
   "stroke/index.html": {
-    "size": 15454,
-    "rev": "7c9bae0f07a4419276a0030832d6f6a8a2575738dbbaaa4555517fbc83aee566",
+    "size": 15491,
+    "rev": "81a57ed92a147bafeb9459506c91071e81fe1618e667982da296b0c5a923745a",
     "core": true
   },
   "stroke/speech.js": {
-    "size": 14292,
-    "rev": "44de7f698b6a8646b03d946355ad9bbbe97889c5ee56844e52d791c81585e797",
+    "size": 14305,
+    "rev": "50307182e39f100ebae207f2bb5ec2cb06e1c9290236760bd6e7297e78798887",
     "core": true
   },
   "stroke/extra.js": {
@@ -176,1803 +176,1803 @@ self.ASSETS = {
     "core": false
   },
   "resources/speech/appointment.m4a": {
-    "size": 81779,
-    "rev": "27212bc03c55305739e5f5ff4608cb78f0c7cd8495b272efde4901139d97f5c5",
+    "size": 59003,
+    "rev": "1c5c184a957b33f025e16793ec082959511c6d3ce41d2275cf3be5eacca01ea2",
     "core": false
   },
   "resources/speech/appointment.mp4": {
-    "size": 122244,
-    "rev": "fedfcad02eb8f4e4b2042a6dc9fa3710c6d6545197a3dfd15ea0c50f897fb291",
+    "size": 95896,
+    "rev": "0e5d299779286fee679f73a694cf8e6248a21f14cd3d61259b79c1d766ae2ea2",
     "core": false
   },
   "resources/speech/appointment.vtt": {
     "size": 172,
-    "rev": "9027642c09dbf3eb39149692a2283c8cea14564ddb25ccb8f344cf51ef30beeb",
+    "rev": "d818ff73648324600eaff31938c8898f3e39e1686d53f02318f15d978d29220f",
     "core": false
   },
   "resources/speech/bye.m4a": {
-    "size": 80511,
-    "rev": "2d1c64a9f68d80e17b1873bdbb7baffdba259b3228c594fc51ddcbd76c0e7732",
+    "size": 56464,
+    "rev": "595897232b2b035279efc933d7667458652162d071244756d4f6006031a8b1fa",
     "core": false
   },
   "resources/speech/bye.mp4": {
-    "size": 121208,
-    "rev": "59f8700dc19e5532735ace3d7ee21acb8bf5565e3ea5637233cfd36744fe7807",
+    "size": 93840,
+    "rev": "260211431166f5cbcbee13b6e26449e0ea2747014d40fd957295ba7547f500eb",
     "core": false
   },
   "resources/speech/bye.vtt": {
     "size": 169,
-    "rev": "532ae6ff538174a86cdbdd700e60a41e089aa0febc9208e6cfb56b55322a2241",
+    "rev": "f48aea0efc1a2d7168572c87ca09a18cb5c5f1de9570ca3a772b2577cbefcd6b",
     "core": false
   },
   "resources/speech/choose.m4a": {
-    "size": 84307,
-    "rev": "980391d8a2dd0fcf6cee512984d468adc7dfb77480d08302548af0f81e023c57",
+    "size": 69104,
+    "rev": "db7ee7759616f44a2c8e846c8c60d7e8727d7dd2c5a103ad44b912d63c4267a3",
     "core": false
   },
   "resources/speech/choose.mp4": {
-    "size": 143833,
-    "rev": "fe1aea63d335e9d09b45a3d61851903fcc3483accc06519a79310708025aa802",
+    "size": 110146,
+    "rev": "a57fcc81df590a011cdab9e82c54948ec6344642f2efa3365f5e5f7fd905c2a9",
     "core": false
   },
   "resources/speech/choose.vtt": {
     "size": 178,
-    "rev": "8bf3491426a094b2f699b5357c561c3c208c0808f963ec2232127cce6df594e2",
+    "rev": "88ba9fa2f9ea2e90b47f1097245631496c6ec7a5cb9f871ffdfcef56633a74cc",
     "core": false
   },
   "resources/speech/comfort.m4a": {
-    "size": 78154,
-    "rev": "026f4f72a2d5bcedd89f9a96e55cbac19a8cb7e6cfbf249379e7f1f7772771f3",
+    "size": 61069,
+    "rev": "45b390459ca5812971680fedd0b09b60496ed9b598b10b39adcaeaca403dace1",
     "core": false
   },
   "resources/speech/comfort.mp4": {
-    "size": 118497,
-    "rev": "538d4f0c5e6bdf6dcfa4f2686a25ffb9ada0c286412458e8ef1536d0d8fc8e91",
+    "size": 98249,
+    "rev": "2c4dfeb413e2dc4e71949f0d615303703a245448a21cd1ad5243a227f3596c48",
     "core": false
   },
   "resources/speech/comfort.vtt": {
     "size": 172,
-    "rev": "5a5823664d895c55369c3ef1fc41943224f7e609e2c25111286fcc3b267886d3",
+    "rev": "710495b57f37674fbae541b9fab4e4c23741ba8b1ba661a072fc8147d1363c2f",
     "core": false
   },
   "resources/speech/decline.m4a": {
-    "size": 85683,
-    "rev": "3e20596dcad152b84da3b2ed5c19ca7508cd4c8cf97c333e08f0b1e40a5ec551",
+    "size": 61070,
+    "rev": "b4ec9538ec50706c672bcbef704c94b2b6857fd5e89beadb64a7670f53d64547",
     "core": false
   },
   "resources/speech/decline.mp4": {
-    "size": 144653,
-    "rev": "9421d9cc3c41eedca2aa0bb4d67a0836fc9216828b6e322a5a659d982848ac99",
+    "size": 99941,
+    "rev": "0a1d52addbcd7ab6eef2ffcc3ee1d5efc4ed382ed007c32727eb8d0b905845aa",
     "core": false
   },
   "resources/speech/decline.vtt": {
     "size": 175,
-    "rev": "afcb04fb81bc641e58c43122558a968eb2d91d82748c200258cb2c9a6a4a41f3",
+    "rev": "de01ea8d763329ea8ece4e5d4923c3c745b03003edc86e54725d3e028725963c",
     "core": false
   },
   "resources/speech/gesture.m4a": {
-    "size": 91463,
-    "rev": "29407ac956ce7acf96a9ef2e516dc3e720eed3896f4ce04fd25e172dcfbb385e",
+    "size": 63206,
+    "rev": "98481c90cf930aacbd6110d55b378faab1cc66899977d6f0b994c88dd815dd3d",
     "core": false
   },
   "resources/speech/gesture.mp4": {
-    "size": 157071,
-    "rev": "4e63607bc1b6cd7c7d35540a55498a40edb9006f269065a3b4a826a8ca2fc9b0",
+    "size": 105853,
+    "rev": "bc7d8bd99ee3005567add95d06bb1b1bbf181fa4a5142c3296ff0f30fca8b7ae",
     "core": false
   },
   "resources/speech/gesture.vtt": {
     "size": 184,
-    "rev": "f684962f9ea4e6d0bdc3c3df41b9f635cb590f7d9d2b6d7b535d361b7bd6e280",
+    "rev": "69f4f9f9b97e5685224367065f9b0fa9b1977c3f94468517270362bacdc21a25",
     "core": false
   },
   "resources/speech/invite.m4a": {
-    "size": 79736,
-    "rev": "31e85639545d1707327ce65b1139a2088c0bc886f9e4dd3f9b952bb12a15927d",
+    "size": 62908,
+    "rev": "2766ae524dc151cf43a1b5559b7751468f82e482e95a63a3ba3def207fdc2076",
     "core": false
   },
   "resources/speech/invite.mp4": {
-    "size": 121524,
-    "rev": "056c198b55df96eeb6a01436d6e2c1d411874022b712dbf5ae38d652b881ddcb",
+    "size": 101569,
+    "rev": "21da027477a3915366d0c6469f18fee7732309e7a823dd8b693dfa8d673dd401",
     "core": false
   },
   "resources/speech/invite.vtt": {
     "size": 175,
-    "rev": "5ae14389493d1b2168c61e827059bbfec442dcb242fb617dfe4f4b22184c200c",
+    "rev": "eb940fa0c6d1759bfb0b98c8fdfcf8047f6c312eb01c53c7900a3dc437645260",
     "core": false
   },
   "resources/speech/listen.m4a": {
-    "size": 81774,
-    "rev": "d01838a90843d3093c07185740b14e6f3086a558b01451a05143dabeda2562df",
+    "size": 52033,
+    "rev": "b153b1495a4601b00dc0a6a75450ab9155973091ff13a98e34d2c69366c59da9",
     "core": false
   },
   "resources/speech/listen.mp4": {
-    "size": 123185,
-    "rev": "c11eb9adfb76f0516e6da221955a66b71b0e466fba6c756a748ac55d4f218acf",
+    "size": 90117,
+    "rev": "80fed435eac22f7343bd4d00ea9886f2ba1e0a58876a4ab25679c037927847a5",
     "core": false
   },
   "resources/speech/listen.vtt": {
     "size": 166,
-    "rev": "cc4b01f2bfd6a1622ae0395dc194ab801cfbfd01cb095c7a11b6807b8a59ebb8",
+    "rev": "9c25235a6ff433a8678b753c2a4d25aa9d6b4388d831821161ec04c696b7e7b7",
     "core": false
   },
   "resources/speech/lost.m4a": {
-    "size": 74612,
-    "rev": "75bb22f227eacb43005d5bcdcfcd1c294325b5511b645930f1770025496a0b92",
+    "size": 54183,
+    "rev": "84c5972b02de4cda50248aa96628a04a4e55bb874567891670f18f1d23033682",
     "core": false
   },
   "resources/speech/lost.mp4": {
-    "size": 132119,
-    "rev": "ce49af5a0f706cb4fd333bbd33294dacad5d9ff2c4e0261dbac93a47ee15f0d9",
+    "size": 90283,
+    "rev": "752c3af53653d41f9c1f5f32574c8661ccb828fcf946ea459cb454b2a3751137",
     "core": false
   },
   "resources/speech/lost.vtt": {
     "size": 166,
-    "rev": "7ef6bf88565c94d418b4491d1fcace11e6099f4660a11c99cdbcb90a73a6fa95",
+    "rev": "188305459345552ba9406bed9e96be3f7d0464572a031b31622055debd85e029",
     "core": false
   },
   "resources/speech/name.m4a": {
-    "size": 63084,
-    "rev": "3922b690dc8135a65727f82f9359cf52ad44c664d52288c1610d8f2e48f91ea0",
+    "size": 50163,
+    "rev": "0f60f0c1fde603526ee46ff8bd56a344308cb9d5d9030eb19621133311237e87",
     "core": false
   },
   "resources/speech/name.mp4": {
-    "size": 100573,
-    "rev": "23f108fb25cbb61ded3bf79d87cb2077ce446c939953bbfdbe9bdb084e645646",
+    "size": 85133,
+    "rev": "bde9c13ea51619b8bbb610d89d124255708192737443c5248ba51fc6d47d9a1a",
     "core": false
   },
   "resources/speech/name.vtt": {
     "size": 160,
-    "rev": "0b5e076e0133f324cf3ee59ccdffe375fe30f8408475d04f6803e0104ce87036",
+    "rev": "526c295b67371bfcbe0b43682508e4d43ff84ee2a988f6b96afe51ca41d33a2e",
     "core": false
   },
   "resources/speech/order.m4a": {
-    "size": 68794,
-    "rev": "33fa78f1d273a28b5556b1a1bf93b7c2e3c7cbbb7d0d76306570101147d40991",
+    "size": 52772,
+    "rev": "cf14c95ff74486746c33c6a41dd1c0a736574b638995009e28c052c1c7972bf8",
     "core": false
   },
   "resources/speech/order.mp4": {
-    "size": 105947,
-    "rev": "a5fa8c19c40127555c3bfb0f68fbefb6bf5eae4bb57bf4acd4f5d86d4d5450a8",
+    "size": 87409,
+    "rev": "c60932a5fa740660246a41a908333be3f48249541062afaedae533a44ce222da",
     "core": false
   },
   "resources/speech/order.vtt": {
     "size": 160,
-    "rev": "cb7128af427a3b9536020e3ce91529c14bee05098ba44860348cb5add78e6997",
+    "rev": "0bc66f22320a9ab06ddcc418864cd397eda2fa2587622e914604124b26dd3658",
     "core": false
   },
   "resources/speech/pain.m4a": {
-    "size": 60464,
-    "rev": "c85d0b6ca550bc31de97a9f1d0c910237cdde491b6a2b5498dae52da08dc2500",
+    "size": 47368,
+    "rev": "a0ae560cee116a4f9e86ee5a23af66e5b856524aa3fe95f121658eb85e350630",
     "core": false
   },
   "resources/speech/pain.mp4": {
-    "size": 97763,
-    "rev": "4aa81b9e7bbb1118fbb3791861abd905b231cc79d754a6a6461999239e096032",
+    "size": 81735,
+    "rev": "e3a883c851e3f1039e8d1fb28c27325c77706a0afa692ee8d1c7039b7f2c0fdb",
     "core": false
   },
   "resources/speech/pain.vtt": {
     "size": 160,
-    "rev": "d47096758cb19ed116fff388082ed37f22a22e10332691fa6df56217a8759e45",
+    "rev": "cdf010b056512e487b6b3ede026e44d8470c969f4a4bae000b92a2acb96e5680",
     "core": false
   },
   "resources/speech/pause.m4a": {
-    "size": 72251,
-    "rev": "5a37b3dd902b3b5f26168195ff9b7dfc28b0a35800bb0897b1a71b3e672832f8",
+    "size": 54975,
+    "rev": "e0b1fb058d8a146c954c8e5c5baab3860ca276526ada890b467e73b64ccf730c",
     "core": false
   },
   "resources/speech/pause.mp4": {
-    "size": 109507,
-    "rev": "877fa08c8f92077cf9f7833d27b493ffce98a432432beada11f9128774baeeba",
+    "size": 89076,
+    "rev": "00e92ed8e11fe1424dfef228d92bed98ae527fef3d400a5d936179668db4ca39",
     "core": false
   },
   "resources/speech/pause.vtt": {
     "size": 166,
-    "rev": "d1bf17a77a078bdca559c44acda017aa80a6250f126a8a3e0bee00ed119921f5",
+    "rev": "b15ed1eeb8f7046ad999bd1676d11890cf6f6fb5164e010b7edfb3c237c90828",
     "core": false
   },
   "resources/speech/person.m4a": {
-    "size": 82852,
-    "rev": "9a151c65790f79ff24acb13ad31ba02ccf8ec17afd4d17a4b3e81a3e50e17433",
+    "size": 62490,
+    "rev": "0308a829059755b57137e24b2800092e0f6cc2772bb6d886b8be2dcd74f05680",
     "core": false
   },
   "resources/speech/person.mp4": {
-    "size": 141923,
-    "rev": "62e0554fa9d61c56215e550be49209906aa725db047305c7a53600d5dc5f583a",
+    "size": 101113,
+    "rev": "93bccf69bac92da068114497e06b11239e28f2155e0e403ae5e79ed3b97538e4",
     "core": false
   },
   "resources/speech/person.vtt": {
     "size": 175,
-    "rev": "c997b5817eb22eed6a9b1d4d6ca66d4a47edeb8b0310c86b95b2521b184929ef",
+    "rev": "2c76ca71e5aeb8c21ee7789dabe0f676bcd86989faf431116765da294c62f3b4",
     "core": false
   },
   "resources/speech/phone.m4a": {
-    "size": 86935,
-    "rev": "743c505fb72de6c2499832e04e730abb4866d52bf4d9509d5bb89fd1733e4e77",
+    "size": 72810,
+    "rev": "f928822c2040c1ad0674b1485478d998e80305b361ae13467a2c99c8188e45d4",
     "core": false
   },
   "resources/speech/phone.mp4": {
-    "size": 148120,
-    "rev": "4f52ec3e08a327352571dec26ff34f1a8e7ff78b2b005c777ec0c3d0cf247e20",
+    "size": 111630,
+    "rev": "af735336d2b110b5f443dbcd17a3b50b7dc946e01b4da34c0b43f3858047cb26",
     "core": false
   },
   "resources/speech/phone.vtt": {
     "size": 178,
-    "rev": "199812ca47b2b2e1274d6a9e008cb6330b0d06df34efc79d5e8747067a7fa09e",
+    "rev": "1de776dcd334fc74dd44b0134d4c631340b7d76518773a280a3d84ae9d42402d",
     "core": false
   },
   "resources/speech/photo.m4a": {
-    "size": 74524,
-    "rev": "27d87f48becb81df449d06368eca93e58372f1e6be4dbfa1c473d97984e44ed8",
+    "size": 51485,
+    "rev": "2ef4323ea8b426cdb7415d7cb9086e671f205d45f07cfc6475231b3f1b8e765b",
     "core": false
   },
   "resources/speech/photo.mp4": {
-    "size": 111992,
-    "rev": "001e23bea71177686d82165dd6d0ad9e4017bf86b46b7ce2570580422d7baf69",
+    "size": 85550,
+    "rev": "8b2f029dbadf9d4e91c17b1c74395fb8915beee5a19801ee328127c778f45369",
     "core": false
   },
   "resources/speech/photo.vtt": {
     "size": 163,
-    "rev": "d8ce5466981e192ff00cae313e98d2aa35d174b7a2def1a15cebb55df2018bbd",
+    "rev": "13ec9e0b94944c781c55355aa626338474d2afcf5f47d15f27cc406964c476eb",
     "core": false
   },
   "resources/speech/quiet.m4a": {
-    "size": 86967,
-    "rev": "ee5b157a0722e6cd6df96c2f0053baf10e1febaa35803a94960ee35f7d097245",
+    "size": 58390,
+    "rev": "8f5068c3d17f1582e63668d73ab557d30eedde125ef40dfec37ff87ec01987d6",
     "core": false
   },
   "resources/speech/quiet.mp4": {
-    "size": 138413,
-    "rev": "5f39ffcd770763481d3cd926f0e53e085b9e746357522280f2c31545f763fe0d",
+    "size": 93422,
+    "rev": "eb933c12260c5249db7d974097f250a3e86e7bb6b68de9fbdc79793275d346e0",
     "core": false
   },
   "resources/speech/quiet.vtt": {
     "size": 166,
-    "rev": "d292c9b17ac7915e8891aea9032666ce4d829095f0fb23a5861fe37e91d5d9c8",
+    "rev": "57c65a5c6e959e9d4c7321bf2de6503605d9d3265e33467e18dced3352618fef",
     "core": false
   },
   "resources/speech/repeat.m4a": {
-    "size": 72213,
-    "rev": "94c4601a19ba1811445169d31c1256aa83c33876a77d79a42a4c1c0c3049cddd",
+    "size": 56981,
+    "rev": "3618c6e82e9e2568a0de079c5ce34c8e5ab38e50f24dadfe5d44c9a61f920f4f",
     "core": false
   },
   "resources/speech/repeat.mp4": {
-    "size": 110421,
-    "rev": "4c05d5f287a4e82828a1da97ac128c935001e9de5555e95ec0a010e8522e9a37",
+    "size": 91802,
+    "rev": "181e004022a9d95765f991371f94da72c636bdd8fd1728d68fe6c7a14509940a",
     "core": false
   },
   "resources/speech/repeat.vtt": {
     "size": 163,
-    "rev": "64cf216e49d03c9e1bf86ee9b7ad6ae99622f533ed0fd82448e15239b04878e3",
+    "rev": "bc84534d5b497db52b63b986bf9c7322361d14d60958b8dab25400608da8c7e2",
     "core": false
   },
   "resources/speech/scene-001.m4a": {
-    "size": 85245,
-    "rev": "abb1a37ff636ffe838caabac9c7b9b215587e2596ac2bfa9c758e72cfea74e1f",
+    "size": 61779,
+    "rev": "e3282871f11659b127ee5f8c56e672c53537d91a50f60f8f25cbac8199771419",
     "core": false
   },
   "resources/speech/scene-001.mp4": {
-    "size": 145327,
-    "rev": "7d64b823c9b99019204f356e2ddafb4587cb82acf780c0cc49117fe32a6c8a55",
+    "size": 100167,
+    "rev": "d39481370a271bb535d7835c7506b1124a9e8f7534aa98645ff699f22b16a06e",
     "core": false
   },
   "resources/speech/scene-001.vtt": {
     "size": 178,
-    "rev": "b4d485589ed93c7fe81ab846cd5b468662850511de48fc287ce02e536ce76188",
+    "rev": "226a20577c25b8fce5804320c49d4d90ce545d9dfcf03b460cf182149c7b6621",
     "core": false
   },
   "resources/speech/scene-002.m4a": {
-    "size": 96050,
-    "rev": "7603e55bd7c643d18b0eff4e17b301a7926e1f58c70f0af6e44d471a1bafe2ba",
+    "size": 72685,
+    "rev": "6deb3b364370007867313c8fc5afd5ebdf8385f899f36c1a83828f117ebdd2d3",
     "core": false
   },
   "resources/speech/scene-002.mp4": {
-    "size": 160963,
-    "rev": "6c41f16179ed39354aa28f12dc7743fd5795577369492304845797219d44bdd8",
+    "size": 114506,
+    "rev": "2e476c749cd83489effdd2ec2e37a52bb5df1c98f84f808bc1afa6630fbcc247",
     "core": false
   },
   "resources/speech/scene-002.vtt": {
     "size": 184,
-    "rev": "5eccf1526b60aa0b387f24244f16ebded72b4655a4fe0c5cf29189654fe98513",
+    "rev": "9b954ccdc8ae92d2e82bdcc761f804b064fbad8e4d52e85815e5cde7b4d50ddc",
     "core": false
   },
   "resources/speech/scene-003.m4a": {
-    "size": 103555,
-    "rev": "4b0628486247429f66281bd309cac377e8138021cd914038a1d2e282b9dc114d",
+    "size": 71605,
+    "rev": "1200cd5e46b27e2ebdf3ee6a72c9c6dda8ce438ff514ee8560b0fa9a26f2f357",
     "core": false
   },
   "resources/speech/scene-003.mp4": {
-    "size": 168546,
-    "rev": "11eaa6522f1790227fbaf83f4ef5edce36f5fb038ac1b26448f058f8b1a8ddcc",
+    "size": 112536,
+    "rev": "f34b2ad556f908ff90b758c696231f9949164d4b51f627a801dd70edbc846b8b",
     "core": false
   },
   "resources/speech/scene-003.vtt": {
     "size": 187,
-    "rev": "e4b35aad7e8d3bc8e6b8fe7ddac4080bbe5410d31d69140a5fbcced370b2ca11",
+    "rev": "c68e2c00101d4864f1e8bfcf8e7d933473da9a209ab1c596ec7228ab4f9ec7d8",
     "core": false
   },
   "resources/speech/scene-004.m4a": {
-    "size": 102174,
-    "rev": "da5de2a4e98f9a011a226d155abf440fb6a1849826be4663a98318d3faad3045",
+    "size": 81001,
+    "rev": "3007de92a34efe5e90fefce6b15eda26a190612bdea06cbb8a791c6b5332fc90",
     "core": false
   },
   "resources/speech/scene-004.mp4": {
-    "size": 167911,
-    "rev": "02ed141e5b8bbe2e2119ce51e2c7f923115a6f38945c587578b51894c23caf0c",
+    "size": 122661,
+    "rev": "84ff65f7d35d2aeafd6fbde05c0b45b8e73bf0b4d67a00825ac6105fa2f6153a",
     "core": false
   },
   "resources/speech/scene-004.vtt": {
     "size": 193,
-    "rev": "db45eaaea194d5ab3196435dc63258fcfe3ae116c74215d632eb202c31ff0e5e",
+    "rev": "a61fb4d5fe90c2167ba79e901c702e43c49aebb701d930067aa3f1864c89e587",
     "core": false
   },
   "resources/speech/scene-005.m4a": {
-    "size": 80333,
-    "rev": "44081fd231d18d251bd9ad7fb9f289bf233af59cc4bff93c344d4a7f2fc110f4",
+    "size": 58865,
+    "rev": "d65738b918ac818e26127d7c2b29b6826de706b045207778f1e820f6128666a3",
     "core": false
   },
   "resources/speech/scene-005.mp4": {
-    "size": 137050,
-    "rev": "73a493c1d5e4b441c63696f839b8b58f95cb527eb84b87d335e51120d18a5f46",
+    "size": 95746,
+    "rev": "13fb64538a3f3fef4d5fed1c1d650095e9007ecb398c8545d633bf4722be4b1c",
     "core": false
   },
   "resources/speech/scene-005.vtt": {
     "size": 172,
-    "rev": "c07b327fa138bc47c48477fe0cf28b6c4474e56b1f09801eabd3d73df3372933",
+    "rev": "83a95277e9243601e5c0f84b5355d18bd964e906737c892eed8d6d1e0df9292a",
     "core": false
   },
   "resources/speech/scene-006.m4a": {
-    "size": 81933,
-    "rev": "6bd2fe7ef4f5ec6139ea11f082f35cc385edf1e43654a8aef78368b619c29cec",
+    "size": 56188,
+    "rev": "4ec52a44b93630a07eb737b060057dd82a2ac3dd4b2caca7c783a538b2638bb9",
     "core": false
   },
   "resources/speech/scene-006.mp4": {
-    "size": 131749,
-    "rev": "d5818532c6f1587ed8bd279915987e6b10858016eb75c4875a267074ee74531c",
+    "size": 91413,
+    "rev": "5d88dc0efef52ff3f7b95d663170295dce953a53fae2e5edd49046b9a581dfa1",
     "core": false
   },
   "resources/speech/scene-006.vtt": {
     "size": 166,
-    "rev": "d4977738b14fbf541808f4d509adb08907fde0fef7f4b7051817d6dcb3cb64df",
+    "rev": "f0ee5f9be3e9c1fe98f90d93aaef167b6dee9128f65224460f1c8a942d46761f",
     "core": false
   },
   "resources/speech/scene-007.m4a": {
-    "size": 104342,
-    "rev": "2c40aa96476939a16724a11a474418e785a62b32f2c9e3ebafec8dab38442dda",
+    "size": 73565,
+    "rev": "90d4a4ed0581e30d4a67ecc6ae52746463da0c2c9c14c229a6248ae6f41fd31b",
     "core": false
   },
   "resources/speech/scene-007.mp4": {
-    "size": 171808,
-    "rev": "7cf698d9d82a18c3603d1293139ee628c896889c08e4b22e8450594961d62dae",
+    "size": 115402,
+    "rev": "f772e0c331200541b9dee6a9c2bc1e6cd90ff2c8fd0e66edffc741464ba0f9cc",
     "core": false
   },
   "resources/speech/scene-007.vtt": {
     "size": 190,
-    "rev": "e389278de45f0397319bd906da0096138f94cc12090fd933bbad60f083342953",
+    "rev": "f895c4bb8e066c3913486c5c96af94a344f237166601874642a7dd056fc00b61",
     "core": false
   },
   "resources/speech/scene-008.m4a": {
-    "size": 81005,
-    "rev": "583385571020e93bbc22f07a6752228425893c31de58e9ebc0d10b9e8685eee0",
+    "size": 59286,
+    "rev": "9f7d5e14c2a722b7552305703503c6fbfaa16fa2b622c7f0248dfd2d4e16ed36",
     "core": false
   },
   "resources/speech/scene-008.mp4": {
-    "size": 138543,
-    "rev": "d447a9cf135a807955ac4434be9e4d1282de57d96d7cb3ef425ee82f0b83e2b8",
+    "size": 95147,
+    "rev": "5b373e02e13b9e83eb89f59ab6e6e905835968aee3ccc867f2738b12ab9979c7",
     "core": false
   },
   "resources/speech/scene-008.vtt": {
     "size": 175,
-    "rev": "35442078bfde63b1465022e4d4bc07d3f92d7c38f25ff02c6e608df1c6485b77",
+    "rev": "c74c7596b6519726cff68a8f340624c11757b978e4d99131952ae26d325bddb0",
     "core": false
   },
   "resources/speech/scene-009.m4a": {
-    "size": 97682,
-    "rev": "016801e0b2a4f325ed4d8f6d073f10e720078fa85808bcba08c5cc6d7219809b",
+    "size": 67156,
+    "rev": "4201926fed86e5f465f37cfb3c42e55417dae8a6d172b9287d0cd59c8aac0b30",
     "core": false
   },
   "resources/speech/scene-009.mp4": {
-    "size": 160979,
-    "rev": "50da3f67751ff2c33b44d263b09e448bde813dba99e0f5a483498e1d38f22dff",
+    "size": 108689,
+    "rev": "be11619ad1768f731c530d8790b6d839c3bff73a2c7dfc0cab9006f3ba95adc1",
     "core": false
   },
   "resources/speech/scene-009.vtt": {
     "size": 187,
-    "rev": "b23b64d6afc9bd12d6c986755365bc2e49bf47fee2f9b7186c2b7dcf746a80c4",
+    "rev": "5286f35802426e87f12a9c59364d14272463f8bfbd79d3caf78a6875c097ae02",
     "core": false
   },
   "resources/speech/scene-010.m4a": {
-    "size": 104401,
-    "rev": "35c09559d38ddf03009309e934151eee7dc63bd3f85d2f29ba4dfc88a0288b69",
+    "size": 67111,
+    "rev": "a29e2538d0123ece1ab23971311d59d422e0466511b72ce46406e4bcff4d2d57",
     "core": false
   },
   "resources/speech/scene-010.mp4": {
-    "size": 167460,
-    "rev": "b877a04c21b02d58fd9bc234682fb2d13e66ccaf4eefcd38cea3467c7a2189ba",
+    "size": 107389,
+    "rev": "302207240e293e55a01653d4d58c507653028589a8092adbd8322eb05634db63",
     "core": false
   },
   "resources/speech/scene-010.vtt": {
     "size": 184,
-    "rev": "78d2c44d58003ce44bba9b84e7d9aac947c1ae7a89afd694629a5aae0dee43db",
+    "rev": "1820a09df472561d14c1b67241655e3a1408c03d741247d996520159bf009ef9",
     "core": false
   },
   "resources/speech/scene-011.m4a": {
-    "size": 88231,
-    "rev": "e78fe8db59ef82bfaef416eab5010b3f5ed82871941bb7f2ab5623767d158368",
+    "size": 63568,
+    "rev": "097cf257d6162c8aa76b73085decba8acf5918cc0f6d47c2b615e03de6c2e1cb",
     "core": false
   },
   "resources/speech/scene-011.mp4": {
-    "size": 148716,
-    "rev": "1d5bddecca55816ad9f523074010c70b0c221701a70ca63a82bff36ff16fbafc",
+    "size": 101395,
+    "rev": "bae9f31e132775131d2798e940a3820fbd4b504c3194b26284dd62c44257397f",
     "core": false
   },
   "resources/speech/scene-011.vtt": {
     "size": 175,
-    "rev": "d3c7cb18e59279c0bddc4c486fb1d2e57810cb8a59524b78e387b64e127c789a",
+    "rev": "08cc1af6a118c76b27ed4b95e89e5f0cbfb2d5daed65a776f57a4fd49722313f",
     "core": false
   },
   "resources/speech/scene-012.m4a": {
-    "size": 97214,
-    "rev": "691d1eab3cc901ed21ef830abb84b27eae45251621306cf51e848f64fe5fe0f0",
+    "size": 71631,
+    "rev": "0945322546d64233331832520de183a8f56b7d8fd8fbd3b80b79b6646b1ba04a",
     "core": false
   },
   "resources/speech/scene-012.mp4": {
-    "size": 161542,
-    "rev": "7c35f62ff018769e1e14343b4b2695bdf25021674bb477c7c13c492b5a2822de",
+    "size": 111192,
+    "rev": "902cd1453a347dfd9c7eab2415089d1d1ca0a8624ea9c72da1b91622571c7340",
     "core": false
   },
   "resources/speech/scene-012.vtt": {
     "size": 181,
-    "rev": "5b96a044a78a650eec6c0842a562ed61ae1288c7e4d82035fbc60f71041256bc",
+    "rev": "4986a3d396f6ec394e5a55d4413179544bdc35f67a184013ebc87927d2fcd92b",
     "core": false
   },
   "resources/speech/scene-013.m4a": {
-    "size": 81224,
-    "rev": "1d31646f00228533a1929b941b1b40d539f1c59134f9fc21ddaaba339d5ad845",
+    "size": 54304,
+    "rev": "977bf92c88875b59a708f5928733560deb480950af5cef3b849e2eecb49bfcaa",
     "core": false
   },
   "resources/speech/scene-013.mp4": {
-    "size": 121663,
-    "rev": "0dca6d960bd01700dc5c95874a892af0efad44e77df6ea711b6dff7338ac082e",
+    "size": 91525,
+    "rev": "48145ed8c315cec936cc114711dc615c626efb57d75b1e890066f7d36e0cd61e",
     "core": false
   },
   "resources/speech/scene-013.vtt": {
     "size": 172,
-    "rev": "a564bcb457bfeef60f018777ba2f00f0b4ce6b67d1fa04f7c08cf488f9f85473",
+    "rev": "2eefe502aa520209ec3a31a780e1f3d261968cfb5461df1c55148394a6300d69",
     "core": false
   },
   "resources/speech/scene-014.m4a": {
-    "size": 73583,
-    "rev": "4bc60b656f518f103610aa7f3f7cf2b49903e5b380eb594571e14b6649ff7abd",
+    "size": 53749,
+    "rev": "1d183ff7dc3a3020afd0191115fe65a1f6b9e58835b661eeb80bd96e4ec5c3a7",
     "core": false
   },
   "resources/speech/scene-014.mp4": {
-    "size": 112759,
-    "rev": "8f9a837e48d6643c42f2bb2b5783cfbf85cb6712919dfd821d5f6c8b32e5d462",
+    "size": 89558,
+    "rev": "d52fbb4413d9ab118c55c1298f5b073483fb11118322db97ce33b26ddf684b9d",
     "core": false
   },
   "resources/speech/scene-014.vtt": {
     "size": 163,
-    "rev": "86804f8202f704aed83a2477687da3392312844756c5f01963a0f6c5d7e5b1c4",
+    "rev": "7a0e549eacbbc046e06136f7476891a8463b03a9b29eff506e9b589a2d23cfad",
     "core": false
   },
   "resources/speech/scene-015.m4a": {
-    "size": 95308,
-    "rev": "c21d14549c37c129699b64f87bf7bd380e06ae0c93f7420492126bae4a5ca438",
+    "size": 68589,
+    "rev": "b83195d7b9c621284bc2b1b7bd220fa952417ee84af3d5da02979eb092a302b0",
     "core": false
   },
   "resources/speech/scene-015.mp4": {
-    "size": 154870,
-    "rev": "f8786abcc306de26de8e2bb41c4c4e189afd638b2427f1a432c882ffc311b761",
+    "size": 106509,
+    "rev": "e4259bb147994596c39e6add561d89b0647da9412d5b8b62b5a937218fa3124e",
     "core": false
   },
   "resources/speech/scene-015.vtt": {
     "size": 178,
-    "rev": "57ffaee6c660d02d167d070f10f3d8f56d5ef5dda9f267b3cff44a0ee1f47353",
+    "rev": "ae2733f6694001f98e97e0ff8e68913df46a68163452228a06c6172f27af35be",
     "core": false
   },
   "resources/speech/scene-016.m4a": {
-    "size": 80754,
-    "rev": "1196206c0d0618bd6c5cbeb4c68224745762fc585aadef867a3588b17fa929d6",
+    "size": 59777,
+    "rev": "51df95ba7622074399044ae19c1ac983b8f4000a71516972d53581095f333406",
     "core": false
   },
   "resources/speech/scene-016.mp4": {
-    "size": 119061,
-    "rev": "b4e76b2322677d2b75ac8bc2bc481a2064db467268fe5ef7c1989a9f9d82ef2f",
+    "size": 94772,
+    "rev": "9d4213d9967d0ad522998c346819dc8c744d13476f26e3a062430ab3912ace8e",
     "core": false
   },
   "resources/speech/scene-016.vtt": {
     "size": 166,
-    "rev": "726a7e188f66351be30c6d10c23402167c641f29ab33add2572f25aba8f70ecf",
+    "rev": "a4f55b1354d9e92f06c2e620e0bb3cd79112818d2dd9905b696b16e5b9453a5a",
     "core": false
   },
   "resources/speech/scene-017.m4a": {
-    "size": 89872,
-    "rev": "757fbbf2dce927f54bb6c704ca6b8127e89ce3f7583f80ae026c7cc8495ac49a",
+    "size": 59868,
+    "rev": "5a3ded1986e8c1e252b863dde54c086b423ebe239428328679c63b24e8193a02",
     "core": false
   },
   "resources/speech/scene-017.mp4": {
-    "size": 154442,
-    "rev": "1c49dfca3e21f883f96edb7dc930fef6d00e433cf074084a6cc5abb5e53adaae",
+    "size": 99643,
+    "rev": "401f339ebaa9153a9d3461f1a0381011895ade60f66220f295f59ad570361ef1",
     "core": false
   },
   "resources/speech/scene-017.vtt": {
     "size": 175,
-    "rev": "bc6279cb2976744b7606606b31ca4c993cf55db5a8c8fbe833428e090df8c2a3",
+    "rev": "e65b9650bb6a17078ca4bf649d258fb55556a7eaf88c59081bbe3fe032a3a7e0",
     "core": false
   },
   "resources/speech/scene-018.m4a": {
-    "size": 73565,
-    "rev": "05ba7d67f05e9fb8fb6fde4a5595431feb7f155b3dafd11c3f8550d4bde069c1",
+    "size": 50888,
+    "rev": "19222038b23d957b3dea03ee9f9cc97e220bcaa487b5bc6e243bfd14227c03ee",
     "core": false
   },
   "resources/speech/scene-018.mp4": {
-    "size": 110728,
-    "rev": "be9302f2c69750539776afb78cdbcc1637f380a2ce59f66533e580b96c200576",
+    "size": 85157,
+    "rev": "a2903db7859bae6201e937f8128c610ce4f303bc032838e0dd914f30205668f6",
     "core": false
   },
   "resources/speech/scene-018.vtt": {
     "size": 163,
-    "rev": "6c9b37690eb68d11ef804d0b8c3ecc8f18a23de5d0d83bf5869362f89ccb134b",
+    "rev": "49c235937bcb01fb532dcfaaaef357a44a35695e62132fc210b01ae406b5b94d",
     "core": false
   },
   "resources/speech/scene-019.m4a": {
-    "size": 80761,
-    "rev": "48fbc31f70c5c182bef4ee4ef3cd2a8e68b525fd6e2f1e0d649110c3edbbd632",
+    "size": 62864,
+    "rev": "659ece32502686bb21d82cf24e3ffc83f7b1f50fb2ae498d0f74ddc90e6571a0",
     "core": false
   },
   "resources/speech/scene-019.mp4": {
-    "size": 134082,
-    "rev": "673377ee50d0fab5f4d17d91ec9a4743ea8010450c429b8ccf2653ad47f44f66",
+    "size": 100172,
+    "rev": "659dedc743ca628e02ed44996db33b58c1b3e90aae1396a7c15c2000895b1a86",
     "core": false
   },
   "resources/speech/scene-019.vtt": {
     "size": 175,
-    "rev": "7ea2271fb401a2be626a9d510731ea325cd5825fb2a571339ac9dde774f84975",
+    "rev": "a80d1910978f548627f0a301b187c43eb592b07fad6664fe6358f72b8844e15d",
     "core": false
   },
   "resources/speech/scene-020.m4a": {
-    "size": 72232,
-    "rev": "e625e7a72c865c480bd09f76e8f56b29787b5e61bc8584679da70a07678f0a88",
+    "size": 52564,
+    "rev": "66b9b5b75b38de456868466d67000adb170731b55722b9cac877b55a6e395d3f",
     "core": false
   },
   "resources/speech/scene-020.mp4": {
-    "size": 110757,
-    "rev": "3841f6ebaff723b970e65879a8785d561e7b2d19b16c9e1e76ce1f172f31bb76",
+    "size": 87938,
+    "rev": "eebca16819b59647595db836bea19add91809953bc2d14aaf11707ab974e0c5e",
     "core": false
   },
   "resources/speech/scene-020.vtt": {
     "size": 169,
-    "rev": "14ff32a3da8524d120a92f5b2c7be3ef18284d6cc8cee7e42e10517606d862f4",
+    "rev": "1c27c9aaf0483db45dc202a4053647fad6b18d3471c86bdede7938c777359737",
     "core": false
   },
   "resources/speech/scene-021.m4a": {
-    "size": 92898,
-    "rev": "3a19d8d49cf6db8f083794122b086d65ffdeaf29a0f165bcde79c5b0b8633b52",
+    "size": 61620,
+    "rev": "d63d1c6055c5c41c77f96f18bf14ab4f68705f0c1ed748736ba95399514be336",
     "core": false
   },
   "resources/speech/scene-021.mp4": {
-    "size": 149251,
-    "rev": "7f58a2fa419b107890323b7f90206df9adee5d638034d3357e0392b16ed4b5de",
+    "size": 99627,
+    "rev": "71a6a99074bdcf2c150411d516df58798d6f4b7a6a257e8f4a1e409cf03fee6d",
     "core": false
   },
   "resources/speech/scene-021.vtt": {
     "size": 175,
-    "rev": "6c29aceeefac5ec438584ad9712f9f2680118227f187dec79ce7d17f79f83034",
+    "rev": "5f8211adf569746a851ac112757e89d7e1f2d29677da740fed4e9cd63ac759a2",
     "core": false
   },
   "resources/speech/scene-022.m4a": {
-    "size": 73410,
-    "rev": "ab6b98e87615cd27a2aaf94631b4bf65dac5a973b4c68533f760ab2aa8319ec3",
+    "size": 53979,
+    "rev": "210344977673e1aff0d2da7617afb39123d41194fbd6248d8fc2a793855dba13",
     "core": false
   },
   "resources/speech/scene-022.mp4": {
-    "size": 112846,
-    "rev": "98e182c0848e29a792c39203728702a599f4718c99d39dc57cf892e558a4f6e0",
+    "size": 90680,
+    "rev": "2d9a4ccda8ac1bc0476be65b1f4257c59cc2e8b85b15b5be75ff9c6f8b03acae",
     "core": false
   },
   "resources/speech/scene-022.vtt": {
     "size": 166,
-    "rev": "01734a651bd8de66bcab21241c4f2065d600078b457eb28bbf63edef87947e1a",
+    "rev": "23d686e37e85394f04cd5f49e15c61de8eae48b06cf5135962d9e5b6730ee422",
     "core": false
   },
   "resources/speech/scene-023.m4a": {
-    "size": 69094,
-    "rev": "d6c60966c8450e04a595c9fe66e5a5044296230ba79d4ee6bf26705a18c529a7",
+    "size": 52878,
+    "rev": "f7c84afb4263db919a756a87e6a2fa13f6f104d680cd3ca4b9bdc0bbeb605c35",
     "core": false
   },
   "resources/speech/scene-023.mp4": {
-    "size": 106429,
-    "rev": "2d2ecfe385932d81d127beb378c82dd7fc9ca66ee726e16bcc70606e3c46f750",
+    "size": 86838,
+    "rev": "df335136dc3d8e636877b94147a112a34b148e4b74848fe8927abaa7512d94e5",
     "core": false
   },
   "resources/speech/scene-023.vtt": {
     "size": 160,
-    "rev": "164b130096f4cec6530b90b7683dcb0d79a906345bf0df14041695182ac0487d",
+    "rev": "b6e1287d13b320264f3250b97d597d503e16954fe49dde08e489f4743b246d84",
     "core": false
   },
   "resources/speech/scene-024.m4a": {
-    "size": 90073,
-    "rev": "ae2392c5a0891a9f639a6705980b61b1e69920b8b1e515acd24ce7b2036ba126",
+    "size": 62720,
+    "rev": "eba92053f8347396e22e5b5048635b5798622d7a0fe8af5aef796a313191f939",
     "core": false
   },
   "resources/speech/scene-024.mp4": {
-    "size": 149408,
-    "rev": "4f6e8271e5a9b520c8cb4645d05364cdc62cea37c8f097be837b2fe128dac291",
+    "size": 102012,
+    "rev": "ad93376e319656396456dd5b931974b0e5141a1e6fe13abe08e23930fbc8ae96",
     "core": false
   },
   "resources/speech/scene-024.vtt": {
     "size": 175,
-    "rev": "0fedbe99bedfb0b0421c9572c2e48ce7dae719dd0cb34293fa1a648350b0e2ea",
+    "rev": "f5bf15c09e029c3d09dcdb0e5d63cc5b50e0cd282f73e785ae10bb1a7458be74",
     "core": false
   },
   "resources/speech/scene-025.m4a": {
-    "size": 75667,
-    "rev": "a57b1dff852084ffd26511eea42e9c9782509d90285241f1df6f57e5d2f22aca",
+    "size": 52759,
+    "rev": "4eed9d1bf8df8bc147c3ca12dd26f847283e8e269389168c9aaff8e64530ed44",
     "core": false
   },
   "resources/speech/scene-025.mp4": {
-    "size": 113394,
-    "rev": "f98e5c75f19c302b6e6fa212daf19ab0966336e5aaacbb3afc676f753ad08792",
+    "size": 87560,
+    "rev": "1546c087edb086f42b312c3f01077991a38788f59fb56a692330718fc192ac77",
     "core": false
   },
   "resources/speech/scene-025.vtt": {
     "size": 166,
-    "rev": "979da10c0c9501f89358de1faa9bc4883db416e8665b3a06ff5aae9891b96157",
+    "rev": "12fb4d902c812581a1c23eed1587f99b6c52602c78ffff9b625f8dbb1030ed38",
     "core": false
   },
   "resources/speech/scene-026.m4a": {
-    "size": 91498,
-    "rev": "bdb94d42158066384d61ecd751f22cba3d57f07bdc4da2b4899a864d07e46313",
+    "size": 72150,
+    "rev": "810468411d20bbaf3ae1c1cad021f2c86f006a6efbe444b926a407a7adb41538",
     "core": false
   },
   "resources/speech/scene-026.mp4": {
-    "size": 149874,
-    "rev": "faca8290dedb5b5b33ee06182d9b3c4a88c37f69126ccb1c38832ea0afe6d540",
+    "size": 111262,
+    "rev": "8e3ce3b665242a430d7b3c6e52bdbbb8633130110f04bd87620739f5a0ec5501",
     "core": false
   },
   "resources/speech/scene-026.vtt": {
     "size": 184,
-    "rev": "5831093ea09f3de252c079964d6bade88f1862e15285e32947265e16309c3380",
+    "rev": "150902ddaf847b33de7d9966dc41a615c66fbf17bfc4cad1687a48d81b770138",
     "core": false
   },
   "resources/speech/scene-027.m4a": {
-    "size": 79255,
-    "rev": "4786038960ebd2d79da08b7900a8974c24402e3ea88c79690e324bfe288c493a",
+    "size": 61504,
+    "rev": "998d75e9ea81b6c3ae76715f775c6e7897ac65d3bb1a635f7943de2ebd5ffe94",
     "core": false
   },
   "resources/speech/scene-027.mp4": {
-    "size": 118847,
-    "rev": "bc526526e1257b04fd43e0fa116ec29ecab84ecb15241aab77ce9f3ff1617fbb",
+    "size": 98168,
+    "rev": "12eb183f03e4c714cfe0b0d0a2d6628902b935861071f143017e91b1a58e0dc2",
     "core": false
   },
   "resources/speech/scene-027.vtt": {
     "size": 175,
-    "rev": "afbcd3cdc439aad381e6904b116a4623f221e6f74f9cd4a471a7b14532af4b9f",
+    "rev": "c9921efeb68fd7350160ebf799ca454de1159d7dc8cee1ff241b63e0a4ae3dc9",
     "core": false
   },
   "resources/speech/scene-028.m4a": {
-    "size": 114156,
-    "rev": "93ade513cad4db9414329f9d7ee5e226c6e2201d248609b1bb26e8a76659243f",
+    "size": 84096,
+    "rev": "8047dd831731992e22b1ecdc4767139ee20ca11019645af6c2f437799cacb9a9",
     "core": false
   },
   "resources/speech/scene-028.mp4": {
-    "size": 183976,
-    "rev": "7e2b2e8f3f464cbc529ea6dc780e3788b1219d79c4219d7ca5e0b57390ccef5f",
+    "size": 127598,
+    "rev": "f0e3700b83e1ce226eff889d2434fd22c32ee72f2e1dd1724a2fe0c7499c57a2",
     "core": false
   },
   "resources/speech/scene-028.vtt": {
     "size": 199,
-    "rev": "fd60e0ed3baaeab629009915feb2d70fb150dc344a8248449148c8f80975bfd0",
+    "rev": "233c67fdfd56b30c60de25412b518422cb6fc2dca1c7bc7d811fc7dd58026358",
     "core": false
   },
   "resources/speech/scene-029.m4a": {
-    "size": 65324,
-    "rev": "72fffc50228bc48a457ad48e614a96000c2e3f3de0b0e9be42cd021c0adb4f6c",
+    "size": 46133,
+    "rev": "aa695135c2f2de8a9f176f1eb42eda4ce35c024d9383e028564b466fe9f6ddd9",
     "core": false
   },
   "resources/speech/scene-029.mp4": {
-    "size": 104150,
-    "rev": "9bb61ca42078f40cc3814647475d38478fe7a8ea2fff1a56c5832bfd78a36e3e",
+    "size": 81816,
+    "rev": "c6c12b348071cae0b70be0c7bdadd615bef19e789554f296abaedec218908559",
     "core": false
   },
   "resources/speech/scene-029.vtt": {
     "size": 166,
-    "rev": "a8cf5f0246ee940d7862ccb447c7b1215f9666cae469573089cf89cd07a2d409",
+    "rev": "448daf13f2eaafb67f4b6c64a39ccf64a40071d33cceab7c5bc1c11f386df369",
     "core": false
   },
   "resources/speech/scene-030.m4a": {
-    "size": 70662,
-    "rev": "d0fad71cb018c774486cdf9237485028d84036ed13832da69ba9e81d05912028",
+    "size": 50289,
+    "rev": "156065feac695875f4a33df31ccd0c2ad2a8370aa73a9e2951b197985c5601b1",
     "core": false
   },
   "resources/speech/scene-030.mp4": {
-    "size": 108398,
-    "rev": "a6dd58ea524c960887444f1f6b4a880b16e00b37587abd21e5f938d8321b7ee9",
+    "size": 84726,
+    "rev": "0185e0bb3c85eac41e57b6473f7b93ab821c528cd189233e2771aa7a76f46a15",
     "core": false
   },
   "resources/speech/scene-030.vtt": {
     "size": 166,
-    "rev": "b1fe932aae27dc99c5c9b2481c9be4114918b82dd664ff91b39a4c0bd703940c",
+    "rev": "00edf87a1f555cdb46ed203e7fef3ad0d0f6b9651764fc406ab1e39daebfb365",
     "core": false
   },
   "resources/speech/scene-031.m4a": {
-    "size": 84606,
-    "rev": "38612c08aaa6b4c54ab3e60d14503b218a7694a75132f707501d26bcb83dc96c",
+    "size": 59718,
+    "rev": "3538ea47a3ddc4ecea0e46117d1e724b172ba4355d15a25710f99e0c3e5c60a0",
     "core": false
   },
   "resources/speech/scene-031.mp4": {
-    "size": 138137,
-    "rev": "6f2fb37c112e82070632fecac8de9bd44532ea05f91dcf343c5a5bcd445eeb52",
+    "size": 97347,
+    "rev": "bcff2d20ca2d5cb448d72fdf937022f48878bb32eaa5996bcfba8843a34a0d78",
     "core": false
   },
   "resources/speech/scene-031.vtt": {
     "size": 175,
-    "rev": "b072cf0a7a96435c1585a2787f559fe46dbb589397588e074d24a8b338360522",
+    "rev": "9051d39495af768d395fc4a4dffb059b7559749d92377c3ddc5c2b11518fbfba",
     "core": false
   },
   "resources/speech/scene-032.m4a": {
-    "size": 83201,
-    "rev": "e15dbbf300e1dbb579eb427b1d01e78b0c0b8f84e3818d40999e959892905d1e",
+    "size": 60356,
+    "rev": "ebb7c2553ae5107950a0d2152fa95c5eb21eb3ea67dceb49c2eeb65746263249",
     "core": false
   },
   "resources/speech/scene-032.mp4": {
-    "size": 137302,
-    "rev": "2c308ff543ae5b61273b33156dee1f973625b5ff562c52522525fe4e6bf81def",
+    "size": 93601,
+    "rev": "8137a097ee7ce2570b05571198bfcf3e641cb932012576df8b4ab3ce23339a7b",
     "core": false
   },
   "resources/speech/scene-032.vtt": {
     "size": 166,
-    "rev": "eea64379acdbbf143b2ef851984c298ebc8a7150d262283a221bc4b5757b4748",
+    "rev": "47a595e98bcc3ad67a5e92393c5a83bce3b93c6be2a02fea676348a5ad749081",
     "core": false
   },
   "resources/speech/scene-033.m4a": {
-    "size": 78482,
-    "rev": "70b50283ad7bddc5e10bdeec2cdf6b8c0a582efece8d79eca09c7907071f289c",
+    "size": 56149,
+    "rev": "d01688bd2bda3984419600526bc850501d5d91c25c67e581f16641d64658e220",
     "core": false
   },
   "resources/speech/scene-033.mp4": {
-    "size": 117484,
-    "rev": "cc760562d05d8169b328b89fa15ae112420c51eef0fe259b3114df65cbc63d01",
+    "size": 92236,
+    "rev": "30506cc4b31294a2b6bd2dca51cceb265f1b14cd4d3ea9ef57bf68603786b68f",
     "core": false
   },
   "resources/speech/scene-033.vtt": {
     "size": 169,
-    "rev": "f9e5382549155dabddacfaf77d32f8bf4e0391206ad3730021193c7098be6168",
+    "rev": "2eda1033f1959312ce6d715ccd38aa2d39b918f76b7ce373d97e498aa353f85d",
     "core": false
   },
   "resources/speech/scene-034.m4a": {
-    "size": 103708,
-    "rev": "effe38ea39ef1dbd3695f64cd60a527df4ed4ea942ebd0809ce62b300b6c6a88",
+    "size": 61676,
+    "rev": "19bdcd9a76829a0d33a57bb509ae2d60621aabc2edb65531b88464bead71b2f4",
     "core": false
   },
   "resources/speech/scene-034.mp4": {
-    "size": 164900,
-    "rev": "395a027cee95bb4e7baade955394cf78836907b74c1656d83e6923ec78fbb997",
+    "size": 99338,
+    "rev": "3e404c2519645c5408e82bb86bcffd5c34e22a9618dd6173b60fabb65b5911e9",
     "core": false
   },
   "resources/speech/scene-034.vtt": {
     "size": 175,
-    "rev": "e5ca94fef2f69ea02346ddf582769ee0998a24a03c533954e7a343a5682c85cc",
+    "rev": "d84e8abe881603f5149dc2678e238fdbe5888a60aa22f850fad5c4dd1593a3f9",
     "core": false
   },
   "resources/speech/scene-035.m4a": {
-    "size": 84189,
-    "rev": "c617b5642b99362a322848ece07f8ef283bad7421a9473ce1395b09627fccc0a",
+    "size": 58677,
+    "rev": "e3f00c1c8c4e2e58a49778093e48e646ec639f18653b20a3f1e1b7c439fd23b5",
     "core": false
   },
   "resources/speech/scene-035.mp4": {
-    "size": 124229,
-    "rev": "dc69e3e8eb837392fd4129e93c9f60d5ac9a80516a1fbd27613aca170a9876d0",
+    "size": 95645,
+    "rev": "71b111eeedc9e6cdfc2a221e6862678fd9923bff87d0e523ad213583e96cedd2",
     "core": false
   },
   "resources/speech/scene-035.vtt": {
     "size": 169,
-    "rev": "ba7a4bf5c1eeb36a659d0098c2fdefcc03222e4a336c581ad28447d43ae6eb2b",
+    "rev": "6a5482d5dedf80440396c3cfdd9b9030669b8c364c72dc53fdebf847f8120791",
     "core": false
   },
   "resources/speech/scene-036.m4a": {
-    "size": 84395,
-    "rev": "b0514b9b073470ec4099cc8bcedcab82b4caa03e9c59330a678fb68929be767a",
+    "size": 61967,
+    "rev": "269782022c8ad9ddbce5d51f2cf938546421e7b76eb59538ff56d8610dc46a52",
     "core": false
   },
   "resources/speech/scene-036.mp4": {
-    "size": 123669,
-    "rev": "4266c78a7c7ea6fd631c8dbe8d2bfdaa69af1f99b72eb444858b67664fe8c042",
+    "size": 98430,
+    "rev": "57c8c3f964e516b78240066bf706526bb89e2395606a556b95bd2fc0cb2f5f2e",
     "core": false
   },
   "resources/speech/scene-036.vtt": {
     "size": 172,
-    "rev": "f8acc43ece947dfcf225c2d5c32c459e45b586ecb4380650ab2e12e915e62da7",
+    "rev": "11121d31b3bb1f99fb6f69d78cac7568a240bf9129ab3cf05489d1f20138257b",
     "core": false
   },
   "resources/speech/scene-037.m4a": {
-    "size": 95415,
-    "rev": "67f75e9749e03f84c9a9d7da1eec93ff581e57464b79fecabeaf73d835a9db9b",
+    "size": 67630,
+    "rev": "ea58814a57feb0123a61fe78a6fbdcbb9731b80f64085b02a4903c79ff326169",
     "core": false
   },
   "resources/speech/scene-037.mp4": {
-    "size": 158135,
-    "rev": "ee81f6f6fce07553847db03301563f47f4731bd6fb1677e8266d718bc6d441f9",
+    "size": 107010,
+    "rev": "7ddb0c5bdce22bb129a3c92a5d045aeb15295756ba6168826a8954171055715e",
     "core": false
   },
   "resources/speech/scene-037.vtt": {
     "size": 181,
-    "rev": "a324d45bb4a550981af392874bf3de2bcdc71d7008633b8882ab10eed55149d2",
+    "rev": "b5f8a7f95c95a8f9dc27b8896fac5072a8b4478803e503009b3925ea314dc516",
     "core": false
   },
   "resources/speech/scene-038.m4a": {
-    "size": 69781,
-    "rev": "07ad4a1e3b293b6451be16d75b40ea404d5a17fc719d3af98609cfd3c16cddd9",
+    "size": 49412,
+    "rev": "a9bd3b3c6f52b1b71528a41bea8ff3992d36db811c4b53c8bab60faf8c19c6a3",
     "core": false
   },
   "resources/speech/scene-038.mp4": {
-    "size": 105412,
-    "rev": "94cea2672ef5523ea4853893206eb6b785857703ba5b9124aabd575153f43f9c",
+    "size": 82407,
+    "rev": "227c1ec1d4849c0a7808ce40021d4c3911a11b4d4a5c29dfb3883bf1e9030d9a",
     "core": false
   },
   "resources/speech/scene-038.vtt": {
     "size": 160,
-    "rev": "cae3afc1d2c7520c469e4956a96a0600399cab59bc850a5cfbaeb301b60de0ae",
+    "rev": "784384f64657d2654ca8041fa3e2866edcb0dab711c3952cf4991f58ee89491a",
     "core": false
   },
   "resources/speech/scene-039.m4a": {
-    "size": 63843,
-    "rev": "a74887fc311b94bc98489eee5c2b717ab4b7b5ebf9f251ad64388507894a70f9",
+    "size": 45428,
+    "rev": "0bf977a6dfecc2b9da8594b83615223851e06ff09d61540567f12509dd137cf8",
     "core": false
   },
   "resources/speech/scene-039.mp4": {
-    "size": 101788,
-    "rev": "c895de3ccb122b7b53b1f2ad722547e65886aeb3da77b7f9fef0d7e1bd89f2d8",
+    "size": 80801,
+    "rev": "dd4441f281c5e309fb8be68a9831129ed274612ac1bb6fecffa9081b5f010702",
     "core": false
   },
   "resources/speech/scene-039.vtt": {
     "size": 163,
-    "rev": "d0ab68625969ed6d3beaa6ffd0a88bface7ed45e1ec48fcb7d37243a84174ce3",
+    "rev": "c13ccbe295c70b306fb4f20409e7b3986f742531ac27e972a8e7ae46dec62ef3",
     "core": false
   },
   "resources/speech/scene-040.m4a": {
-    "size": 73935,
-    "rev": "0fcb6da1f3321f28c5cc9e626d7ab7f8ad7914321a7221ab903bd3d6aaa9912f",
+    "size": 52151,
+    "rev": "bc9389f6fe0ec2d21df464a4bb8054358b9921bdf946b706da2cb62507040919",
     "core": false
   },
   "resources/speech/scene-040.mp4": {
-    "size": 110226,
-    "rev": "7cc9eeeba8bd9c1e308f303844ba271a10ff638d8551cdb6e233f55ab7c338ca",
+    "size": 85504,
+    "rev": "5010a08fdddf03357335c7c2009f4ed3baeada7895b693b4f9a54a1e52111802",
     "core": false
   },
   "resources/speech/scene-040.vtt": {
     "size": 166,
-    "rev": "0a2092072c2e8164bb51907556556b7d56d1a33b9462550b0b7623ddb4faa497",
+    "rev": "39a3eafbafd5fb0820e04d6ddc4719aaa73dc818e6189a8af7a5523ef3751d4c",
     "core": false
   },
   "resources/speech/scene-041.m4a": {
-    "size": 65116,
-    "rev": "798fd3bf9e6d915bc97d43974f997167b3e85bfeb28c86763d5f325621f0afa5",
+    "size": 49695,
+    "rev": "a36c88323fa50852c1671346e062d7db9af234a4ceec3a36ed8900f01c89098f",
     "core": false
   },
   "resources/speech/scene-041.mp4": {
-    "size": 101074,
-    "rev": "6a41f9be79ced556d0f2910149e4b237a7994b39eb27d9b19e704c85d659dfb7",
+    "size": 83538,
+    "rev": "f22e84aee7e1e37b4a8dd0b8c7d84c4f96605603aecb98f8cc6abbf5ba55758b",
     "core": false
   },
   "resources/speech/scene-041.vtt": {
     "size": 160,
-    "rev": "2b35e642d0a74e8ceef6b838d108af47da2fb774ff8a1ae15d1de9e3aa807333",
+    "rev": "6e64064aa8ae9514394b7c16352d0c41ebbb0764f4cc17451fb1f20e2bab7e07",
     "core": false
   },
   "resources/speech/scene-042.m4a": {
-    "size": 70115,
-    "rev": "d2617ff4c0ad565c5a87051af2b9aaadfbb9303ed3d9077744e5f04a7f310fc2",
+    "size": 49356,
+    "rev": "3f918969f24ffa8b581aff1801075429ff99ec2896bc9b3da080abf296fc3b3d",
     "core": false
   },
   "resources/speech/scene-042.mp4": {
-    "size": 106152,
-    "rev": "d4318e6a8416cc4aa2505d0935d2a40c2c587be228808f5c6f7ad8c535418504",
+    "size": 82815,
+    "rev": "bdd4bb30ee788e1d731f2e6d45e07f212dd9c9e35922bc03374766f284a74e36",
     "core": false
   },
   "resources/speech/scene-042.vtt": {
     "size": 163,
-    "rev": "da94e3d84fcdd477d27dc21a7b655f8289608be87ba0fd9bab7823e86020a951",
+    "rev": "97c19a4a885a84bb66878239aa100f7697f823100a9a9137b63996367942c582",
     "core": false
   },
   "resources/speech/scene-043.m4a": {
-    "size": 73746,
-    "rev": "0bc623f7a7b43aa94e47c3856845931f934e7f090a42dd902839e785638c6495",
+    "size": 55432,
+    "rev": "17e68ea5cffc5b496896737d7a2b9ba652d048a5176c4b86e0bf4020f3199b17",
     "core": false
   },
   "resources/speech/scene-043.mp4": {
-    "size": 111600,
-    "rev": "d03ebb5adcf0fa646ec106561fb0130e957e502df7722e9a3ce76309f86e4d16",
+    "size": 90485,
+    "rev": "c8487d5379b58693af59783e59a6be61a33de6f20ef5ad5d99aaba6f6776a19d",
     "core": false
   },
   "resources/speech/scene-043.vtt": {
     "size": 166,
-    "rev": "c2ea3a7fb786deff3ffe82e6951772d63812f3500176546556fde2a6ba2f8f83",
+    "rev": "ed526dc1338a94632b72ddaf0c97735dac46a6c3b1857227a807faff753c3501",
     "core": false
   },
   "resources/speech/scene-044.m4a": {
-    "size": 78335,
-    "rev": "c99c48412c4a3c08483633db7b603998d7f41e79652583a27abb035fe8dce1f0",
+    "size": 59756,
+    "rev": "a9d53aae4c4356c9eb5a77b58136be0f28f396a78e5ab2cc5107381ce34df7df",
     "core": false
   },
   "resources/speech/scene-044.mp4": {
-    "size": 119634,
-    "rev": "e8937e27ad2e2a8837191d8a413c50094be86d157efbe556ff259f2997388d47",
+    "size": 97765,
+    "rev": "12d74799086b636396d41f70bfd97d0c0ae1d1aea8a25885bdc19fcfca0e5637",
     "core": false
   },
   "resources/speech/scene-044.vtt": {
     "size": 172,
-    "rev": "0ec516155cf2ae155289887150f10f443edd3bf89790eb93367621d6e12cfe8f",
+    "rev": "0c46a26e4764f304a659bdb01c788ea91c2961bc76118dc48ddeda3d9af5d5f5",
     "core": false
   },
   "resources/speech/scene-045.m4a": {
-    "size": 83903,
-    "rev": "3fd7a601fdcf5710f2d1eb688645b0071e9291c44296275328874cf04a1efbc5",
+    "size": 66123,
+    "rev": "9136cedec407d0bad7f688bd987c382e49e5c23705d6decfbc8962ab5e6862d2",
     "core": false
   },
   "resources/speech/scene-045.mp4": {
-    "size": 138272,
-    "rev": "4054954798c032b19b3a801b0acd6450d957a3326f8ea46bb71dbdf39a2e22b4",
+    "size": 103136,
+    "rev": "20d4d7cdd47809e88329f166b9d929486fb313baba57ae998cd80b86ae1793eb",
     "core": false
   },
   "resources/speech/scene-045.vtt": {
     "size": 175,
-    "rev": "869c38c16591eaa6b5be2de046f88d40218ee0d0ace8766b5ffb2363384fe2b7",
+    "rev": "aa1b795b2189bac4f6cccfc11be7cd9ed840bc4920e23d6ff122038a635d7892",
     "core": false
   },
   "resources/speech/scene-046.m4a": {
-    "size": 82432,
-    "rev": "7eee663e666be6cc0250820585bc0bed02296d99b9bc00fe34757652d319a6f3",
+    "size": 58635,
+    "rev": "5fab7b1a85a9ea42333f3cc905d0b557751c99eafbc6f0faf682a03003e307fd",
     "core": false
   },
   "resources/speech/scene-046.mp4": {
-    "size": 121673,
-    "rev": "60044f650ab2d67a44a0c477abebb2975a416eb490db574d3dc1ac4774725a75",
+    "size": 94810,
+    "rev": "6bc8d0ee1701d61e02e45cdc8549e6af6862a0953103c9d120a064a9b194cfed",
     "core": false
   },
   "resources/speech/scene-046.vtt": {
     "size": 178,
-    "rev": "6b0beecec27a1fde36c6c9be4a9a8ee721116dcc9ed22d862ebccb1e53b98d74",
+    "rev": "7e71e17af4981ae80be15810760ae7fc50020fa064077401043ee40168506588",
     "core": false
   },
   "resources/speech/scene-047.m4a": {
-    "size": 81010,
-    "rev": "41ca9a78ef852fba698a2fbfc7df8ec4386f3ad428baa8f80d9c7e51c503a9dc",
+    "size": 60660,
+    "rev": "125807fb42f8173f142795dfc067d31db8c3410aa1384064ff32974616346407",
     "core": false
   },
   "resources/speech/scene-047.mp4": {
-    "size": 121095,
-    "rev": "f39f1ea11d814ed18c48ba0cc0044f7f6886d9cdf8912878ba77acd373dd6623",
+    "size": 98056,
+    "rev": "432285cd1d5a82ca070530a3392eac531cc60aa30a07ed5f7fa0547201f7088c",
     "core": false
   },
   "resources/speech/scene-047.vtt": {
     "size": 172,
-    "rev": "ef058661dd800b17426c2ebf6c8ce07383609e606045b1d245d74b4ecea304a2",
+    "rev": "e921bce9da5fb882ca4e5af95a782944dacbea92d07520614851d511e21513bb",
     "core": false
   },
   "resources/speech/scene-048.m4a": {
-    "size": 108002,
-    "rev": "23870ff83dcca1ae0a74b4c30973bfbb3c3a366aac086f293d4696de9a5f325b",
+    "size": 80554,
+    "rev": "05856e9457add762e8d4a5f7338920b0dce152c0790af5803cc3a68750618e58",
     "core": false
   },
   "resources/speech/scene-048.mp4": {
-    "size": 173824,
-    "rev": "030063a10fb9c03e340822d4efee8c77eef53eaa09f9d9e9c78742f8e7c9c732",
+    "size": 121779,
+    "rev": "8a6d74dda877c88ce580a87f50eadb5e014dee696292592936aa37ea9f48cdd0",
     "core": false
   },
   "resources/speech/scene-048.vtt": {
     "size": 193,
-    "rev": "bdc813b8c72bcbd3b3350a2ec5f209eafd556d86a7fc066e56bc67d4b96e0b1a",
+    "rev": "0505a8217e85088fde699bb7a08afa23ed4165f08c0b8c64c81aa0b0d8c4fdf8",
     "core": false
   },
   "resources/speech/scene-049.m4a": {
-    "size": 85803,
-    "rev": "85f557f8b097b482a208c471e5e0ee64b2d0b37ad9f9faa9b8c7bd2ded9aadae",
+    "size": 60675,
+    "rev": "2323c3d1c3e7bfb7321061414e12ad41a8aa539510214027bdf295572715d914",
     "core": false
   },
   "resources/speech/scene-049.mp4": {
-    "size": 126684,
-    "rev": "ff883b21a4d9a0f1d328abc7dde6b23a840479a30cd998df951c085c6e0464a9",
+    "size": 98440,
+    "rev": "25f9dd7d186d9619a49c37e063a8cb2518a0b133e44a699462597edfa35bc864",
     "core": false
   },
   "resources/speech/scene-049.vtt": {
     "size": 172,
-    "rev": "e63b7b92b8cfdcd784ed980b64ec5492b7bcf69b8dc7d8440105451a45dfa673",
+    "rev": "cc47f2d133ab229a94236197f580843caaa5985116cbb2f58e1dd2bbcd51feda",
     "core": false
   },
   "resources/speech/scene-050.m4a": {
-    "size": 94368,
-    "rev": "5345b55501f0ab8fac3fc9a5bca7dfae980b822ccf56ca846e821f82bd55bf18",
+    "size": 68390,
+    "rev": "92ad03788a00932f53c58b03384e0888e197d48f2fc6fb63b832a321edb8a50c",
     "core": false
   },
   "resources/speech/scene-050.mp4": {
-    "size": 156146,
-    "rev": "f5fddd78209122d532a33df02e90c78c92e0d8be70f6e1ce2e5b1dd0b52acaee",
+    "size": 107460,
+    "rev": "f55bff678492849b18e6d848beb28ccfadcc16e0b909d4e195591c0b27ea4fb2",
     "core": false
   },
   "resources/speech/scene-050.vtt": {
     "size": 181,
-    "rev": "9ac6bfef5b263b7eaf7bc61e36cd443b8831d7066de878addc840e63e9bccef6",
+    "rev": "f70053d389a094311ce8a3af4e4c0215c24cf4961da4d412d36799b949d86845",
     "core": false
   },
   "resources/speech/scene-051.m4a": {
-    "size": 89252,
-    "rev": "9f8faa94a9aba6b9266fddc4a7d91acae398dccb5b61888a7dd6a4b88351f093",
+    "size": 63062,
+    "rev": "4bcc425039793a0e2f78f95f4925bf111d7d9e77f44573de2aa4b09e57f1eebb",
     "core": false
   },
   "resources/speech/scene-051.mp4": {
-    "size": 147650,
-    "rev": "3fe31b7e960df2c3a87f60b7680a6770ecd6bf5557382f3a0c0f5573f58e30f9",
+    "size": 101206,
+    "rev": "9e6e55349ec2233dc8edfed5ab9c9f75bc41790336d19489e605a68d97abb357",
     "core": false
   },
   "resources/speech/scene-051.vtt": {
     "size": 175,
-    "rev": "d23f88abea8b21652c1674547c536bc5ed13c440ccdac17fd897e88fc6aa1aeb",
+    "rev": "bf81120ae080c8415c008d8ab7dfdf31821845386e3f2319190c0d4f1c4bd150",
     "core": false
   },
   "resources/speech/scene-052.m4a": {
-    "size": 88532,
-    "rev": "bd9482496928049f9e90773bfacf462d1fefe2c3d462640e5d895e7b4c6843a5",
+    "size": 62038,
+    "rev": "633fc1b95b9c75c86071f97d9e9baa29846b698f0dd0b2354861ed44a71df832",
     "core": false
   },
   "resources/speech/scene-052.mp4": {
-    "size": 148307,
-    "rev": "5bdd5727f5dd0ff141409bac0c005f9d89fe535092b9479c812e713da35d824b",
+    "size": 100603,
+    "rev": "7e44aef1440e1f9b4043ed2f7161fec4670278076940ab0a346e892e38a54750",
     "core": false
   },
   "resources/speech/scene-052.vtt": {
     "size": 175,
-    "rev": "ff7fbe2e22a4d4b8c3c215f24bcc00858f6284b760515fd16b082bd7c50fea2b",
+    "rev": "c41a5be17e4658303f54996a70f46dc40de9afe182a1de42047315a799874c77",
     "core": false
   },
   "resources/speech/scene-053.m4a": {
-    "size": 87011,
-    "rev": "4d8e89b678a5125b8dc8c9d6068a9b0a3dbb088a31223b6a2dae256dfb83fe2c",
+    "size": 66795,
+    "rev": "8ab35995063627c65b5e8bdb4ecc4c848136b990c1e6c40511bbd6faba9877ab",
     "core": false
   },
   "resources/speech/scene-053.mp4": {
-    "size": 144051,
-    "rev": "a2fdb25a2e91a1b933763e3a854d9ed082c52fd2fd34d6e03acfe7b05862d59f",
+    "size": 105669,
+    "rev": "91dad77c7757485cf439a6a7eed3c24a3305c95a03c1f4fdbc9b385c353f0d4c",
     "core": false
   },
   "resources/speech/scene-053.vtt": {
     "size": 178,
-    "rev": "3ecd759897be065146d7aea34f02f1d45fdbb6ef9072512e1301e8aecf81aa79",
+    "rev": "143c957f124c009279c4c14106abfa8a77972edd06cc6e454240c7e978ca5829",
     "core": false
   },
   "resources/speech/scene-054.m4a": {
-    "size": 65391,
-    "rev": "a6810a9435ff109876fac7796b965995711872714b54f9b3da32a7725c7d6ede",
+    "size": 46268,
+    "rev": "ac7875c05a36e3908140927d369b55a9452097417bdb269d46a84f28441cc0c8",
     "core": false
   },
   "resources/speech/scene-054.mp4": {
-    "size": 101226,
-    "rev": "7004a4da1aa7616f308b80874eb120896f6dd435a6b57b1eb702d390d46e73d9",
+    "size": 78984,
+    "rev": "6292ba0db82fec3f9291bd59b578ad402bdd9987eeb552226b199cf262580b9c",
     "core": false
   },
   "resources/speech/scene-054.vtt": {
     "size": 157,
-    "rev": "f7ffdb400b769b388d2c92f2c0608d81714127c2487aa6888d7b008b4c4cef35",
+    "rev": "8184e75dcb96874dc9de5114aa3e788d61111344858ad592466888d04ee586f0",
     "core": false
   },
   "resources/speech/scene-055.m4a": {
-    "size": 85260,
-    "rev": "f530f0e18114a51beda4d985e1832ae5965fc3751609d3012c71efb21df7568c",
+    "size": 60779,
+    "rev": "7fb867392d17c921d8f302564e5a7c8416fa308daecf514fbc96aa4e7409f502",
     "core": false
   },
   "resources/speech/scene-055.mp4": {
-    "size": 140895,
-    "rev": "fab4b5bc46b3faa601a0d7820f3623cda51d848407ec9de4822a8740756dbcce",
+    "size": 97829,
+    "rev": "8717f255dcdd74b398d12014c8f88f412e950a95b344fd371337eed2576fd1e0",
     "core": false
   },
   "resources/speech/scene-055.vtt": {
     "size": 175,
-    "rev": "46d2579b1d0052e47b5d69669a16879ed94f0a62b50c9118c693ca4644bf8478",
+    "rev": "ebc60418af1c8c91afc5eb7b90557d3260d089c8da0c0fe37649a5ad5509e349",
     "core": false
   },
   "resources/speech/scene-056.m4a": {
-    "size": 83510,
-    "rev": "1f2d54de6be1b024d09c8369c309d041bd8935efd226f5059915ca34bb20346a",
+    "size": 60681,
+    "rev": "cd4f4ae282e944e8fedf53a1ea1f494fc6371bcbbf2689d1025a7e8daed4adc6",
     "core": false
   },
   "resources/speech/scene-056.mp4": {
-    "size": 136270,
-    "rev": "f6c305cca060553006e59f3827e8b424e8305751b4ae178a4a23bc41b2dc186a",
+    "size": 96249,
+    "rev": "c89042e4ca3ca1916c035f9a8a9886f376f1ab84b8efd3eda4c0dedd5cd878b1",
     "core": false
   },
   "resources/speech/scene-056.vtt": {
     "size": 166,
-    "rev": "e7265d382c305d67eb27aaee3d16202c9fa1207ae3de123b11169b8d69f47ad3",
+    "rev": "845a937c32a9f9b7bee2357f3e57ebf1b2d76362440931717fd6bf942984327d",
     "core": false
   },
   "resources/speech/scene-057.m4a": {
-    "size": 79340,
-    "rev": "2ae7d0dff37441e54ffd4abae3764369bbcedc39f5ed50635ec955592c701420",
+    "size": 58526,
+    "rev": "7ca93c5ab1a7cf25449c3e67bbb0cd1b44f1ad7d29473ea7bfb4dba374e0ea9e",
     "core": false
   },
   "resources/speech/scene-057.mp4": {
-    "size": 137371,
-    "rev": "217442d8f3761be2b0065c756890d9ef60233a5860818e004070817b09abe5b5",
+    "size": 96369,
+    "rev": "f35883282704812c97396cb0e3e884d5a0d30ba445c0651a2d4dac247ab0b141",
     "core": false
   },
   "resources/speech/scene-057.vtt": {
     "size": 172,
-    "rev": "261875cf446275cb30e0d53b5ddbcd6db3beccd1be1cc34caa8a409b72abbbab",
+    "rev": "38f46cfabe4a6afe1bf21da52961897d5ea3b84caa2035b78f5bea77f90c8e0c",
     "core": false
   },
   "resources/speech/scene-058.m4a": {
-    "size": 92899,
-    "rev": "134720d3b86d8db3bdf1d13ac2bb21c2848ef8741e380d5024dedcc5087ea19b",
+    "size": 65588,
+    "rev": "3e3df28624bc477b82a452cf9be076b83b8d89c9d8544b09a91ea540b852c231",
     "core": false
   },
   "resources/speech/scene-058.mp4": {
-    "size": 151636,
-    "rev": "307bf5248d96f352aa78c6e98bd24ca846b53b7709612c02fb3df8a527dde03e",
+    "size": 103821,
+    "rev": "32d37321bea6ef7db5671c41e33d13f1a451b5e2709ee48eee88dfe94ff6c923",
     "core": false
   },
   "resources/speech/scene-058.vtt": {
     "size": 181,
-    "rev": "5a4c7762fdb8204df8401f7845d7027076d20fe7b50edf5e8089a15d052569be",
+    "rev": "6f02e555b70f43ff6f031b525eef4718853902bdbc3ae52467fe3bcd80c81313",
     "core": false
   },
   "resources/speech/scene-059.m4a": {
-    "size": 99506,
-    "rev": "90f0d7f2e17bac12178a809636ff22652fdf570504630035202404b2c9169d40",
+    "size": 67195,
+    "rev": "8bc904280007b01009457d57645863183996404b0399d7d495fb5390211c952a",
     "core": false
   },
   "resources/speech/scene-059.mp4": {
-    "size": 162484,
-    "rev": "d32d135d4d87ca6e76c765758e2468c2149a5a0e49c9f2ac8b498ab78c59d559",
+    "size": 107523,
+    "rev": "04c7823f316affe555cbc6e9f47c71b82f4142476ca137aa6b8ff66dc3f5f65d",
     "core": false
   },
   "resources/speech/scene-059.vtt": {
     "size": 178,
-    "rev": "7f49e1ba39d86e60a80f8c85400c9a7a9acf6a4e3efe1b8a45e88374d2b36983",
+    "rev": "ffe40aca4a9199cba7b305c323ff89ccfafb4be954a7f0df89252fe09075752d",
     "core": false
   },
   "resources/speech/scene-060.m4a": {
-    "size": 77154,
-    "rev": "64cf0c765967777f5c4d44312d76dc479d80e12d723db5a3e5f6f3006dfd8b25",
+    "size": 57745,
+    "rev": "7d2d0e4ddb4f86d5de50c5959404e433ca4e3d88046850b4e35ff8a1d92c3ea7",
     "core": false
   },
   "resources/speech/scene-060.mp4": {
-    "size": 117029,
-    "rev": "b728c9b85b6c859c8be8eba229c2120ce9b3c6e47180aa32dacd2797a9b8ee69",
+    "size": 94670,
+    "rev": "b2ee9fdb7bcc07060ef253746bfdbf7ada0be61631bf2b38fe9aa83e1b58e16b",
     "core": false
   },
   "resources/speech/scene-060.vtt": {
     "size": 169,
-    "rev": "411c519f44ace9b312d03025c2ebcc8364ada0b1a8f225c819561f32a9498815",
+    "rev": "3367309026a1d1d4e81be0be9ffb29fb1db7cf0c97802fb0f1a3e072ffd8e5b1",
     "core": false
   },
   "resources/speech/scene-061.m4a": {
-    "size": 89819,
-    "rev": "d2fd00266e0e55ac8ad98db23f9d8aaaa3872906dd4c780cd54886f94debe913",
+    "size": 65001,
+    "rev": "0e348ec7d3b088959db822405846282f9f794bc629b5efe5ab8498506cf6ee09",
     "core": false
   },
   "resources/speech/scene-061.mp4": {
-    "size": 150342,
-    "rev": "e94328a7c3eea4370ed227cc39ffd5d1628310e38761cbc2892f50c683b0f246",
+    "size": 104456,
+    "rev": "61b7f8813c48cbb2656bbf96689e24ce51739dbabc3e593c51cf62ce74ae21e8",
     "core": false
   },
   "resources/speech/scene-061.vtt": {
     "size": 175,
-    "rev": "72109e12df8a4d929699d5f71015c5dd56475844a2f877954612975947c9e2de",
+    "rev": "f83d19dfbf8a7c5bff381cc49c6c3fc4e5e4c5746ebf25913e3eeaec740f6a41",
     "core": false
   },
   "resources/speech/scene-062.m4a": {
-    "size": 80940,
-    "rev": "f4e4c98def7de399f96f35207f6f88645b0bfe514fa54ecaafd4dd16e5cc09bc",
+    "size": 65819,
+    "rev": "51629f6045f232c417d4a36295cd2d17674687a3bd42656faab2c2f1b84112e9",
     "core": false
   },
   "resources/speech/scene-062.mp4": {
-    "size": 119227,
-    "rev": "be6d15f63449371a18a37919ce7affaa42273520ce76d02fcb746dfe8d2d5971",
+    "size": 101581,
+    "rev": "82ed63c5f690607851e6c80ad43de89e2d783f61ac2a609be03fdee30abf7974",
     "core": false
   },
   "resources/speech/scene-062.vtt": {
     "size": 175,
-    "rev": "b0a5dbd7ff41059b7cb7c2e9f768a2a10425bdbd0b282f41fa08ccc3ca7b8667",
+    "rev": "88a78530e07086d25d40ca0bcab9db0e8295ed32161ee665328a7ed176aa7166",
     "core": false
   },
   "resources/speech/scene-063.m4a": {
-    "size": 85320,
-    "rev": "4ed7fd56325dbb8ccda91a27de091498e9115ad72e71ec19d816d2f57c137c5f",
+    "size": 59985,
+    "rev": "ceadfd319bae418a87b1a34b1a47bc8374e6dd2103e29f120ceaa196c81c7981",
     "core": false
   },
   "resources/speech/scene-063.mp4": {
-    "size": 139603,
-    "rev": "f69104ee3749f3104b392572b6deffa774d289d97af645b78b0b29196f12aebd",
+    "size": 97754,
+    "rev": "9e9c0438a379ca045bedc148be44974eb9acaa25ccc5b6c984a48f6496935376",
     "core": false
   },
   "resources/speech/scene-063.vtt": {
     "size": 178,
-    "rev": "c7f01f24b12607f46de884b47524b2738ca6683965c5c1b00c304e4f63f18e54",
+    "rev": "73d41aafde411c933ae1c26041968f9e2c45507237e0c5d44cfdbafd905ff06d",
     "core": false
   },
   "resources/speech/scene-064.m4a": {
-    "size": 81582,
-    "rev": "f6c8423a0d749ac09f936865429b0d46a1d5c57ba4cf94f8970f7c859fe23921",
+    "size": 55613,
+    "rev": "9524566228ceab3d00d312fccbd4662885f15aa44cc78e58a7afb45e32681660",
     "core": false
   },
   "resources/speech/scene-064.mp4": {
-    "size": 120909,
-    "rev": "3fc26b341f21ab2a492be993b0e8495347df9d5170de9f922215bc120af22e99",
+    "size": 91617,
+    "rev": "793a4aabde68ec5ec8e64212d27326a3ee032e1f5e89b1dbfd59680fc512099d",
     "core": false
   },
   "resources/speech/scene-064.vtt": {
     "size": 172,
-    "rev": "993f09c644121c174a1d4d4cceab811e018c51db15eb4f7d56d495a44c33d9c6",
+    "rev": "5620da04bd79362d527987d4e64cb97e90d2637f0c4ff4bba53f90caac172e63",
     "core": false
   },
   "resources/speech/scene-065.m4a": {
-    "size": 88770,
-    "rev": "4928b75c74b23be276c526955e9c2b3292ad03bbebd37baae32a5b66e9a1b42a",
+    "size": 65152,
+    "rev": "888414086a67ebd374ec2fb866df61a12a6488b1e8d3338066c372dc5c25f788",
     "core": false
   },
   "resources/speech/scene-065.mp4": {
-    "size": 146092,
-    "rev": "c2c99ce40ea5f2ec90e14af3b6706a655276e88a678b3d8ac5b300d404de43dd",
+    "size": 102490,
+    "rev": "9c4c993e6ed914bee309b29881165883bab70091588b465f5753dd70a882a343",
     "core": false
   },
   "resources/speech/scene-065.vtt": {
     "size": 175,
-    "rev": "35e5117092cf7794bad9339b13e59f45ab39eae72153738a7b4a6587b0a46f1e",
+    "rev": "306d29e952a97ba9131751ad25f99dc552aa7cd5a77ee7ec19391e10e0631b92",
     "core": false
   },
   "resources/speech/scene-066.m4a": {
-    "size": 84161,
-    "rev": "de23e4a830e5b7f0bfa1f204cbc2fbf3242d0ffc902e3f18c916e2f71c7766d1",
+    "size": 63516,
+    "rev": "7a77c6d624680e9bdb5ed72f7e5da8456eeb32e4793e3ec6eaffd6f3059ecd36",
     "core": false
   },
   "resources/speech/scene-066.mp4": {
-    "size": 137608,
-    "rev": "4f3048b0dedc668f3c90ff56a3a0fc5f6b7ccb49be81ab6af88952fbc244b587",
+    "size": 101298,
+    "rev": "f1fb9659d5f726eee5ff33bd09d74767080fe00ed8734f1b5dc43de507bf53cc",
     "core": false
   },
   "resources/speech/scene-066.vtt": {
     "size": 175,
-    "rev": "a3199e885bfed3b421b94ddf141e132d9a369ef4aeaf54ecb353db7664df3948",
+    "rev": "856d42c2fbeaf91091966d7fefdf51bb4cb4c1e5bdd7fbb080e928a99cd46288",
     "core": false
   },
   "resources/speech/scene-067.m4a": {
-    "size": 98537,
-    "rev": "0fb71d14417ed9183b0a5f871b330ea06a7c75b86df393842912e3698b03f967",
+    "size": 67785,
+    "rev": "093e78a8b45a5ad9c0f9c599de3fdc40b1a5a6b2510a0b09cb029d70c7916de9",
     "core": false
   },
   "resources/speech/scene-067.mp4": {
-    "size": 161495,
-    "rev": "d01aa0c3fda0ad865c81ba86d7a9ffc0733b719f46284ddbbedd74e4efd6ea58",
+    "size": 108151,
+    "rev": "534d2993560a25dd72e5670db08f6f77ddf495f86f54ac3f7a9be792156d5047",
     "core": false
   },
   "resources/speech/scene-067.vtt": {
     "size": 178,
-    "rev": "1c2f0bd3dc7ed7a9193060a33f10cd7521213591848d7fa9a895e9b6d5a47f8b",
+    "rev": "01b9b0bd9bea7820ac924567314de290e16450a473d1d319b36b86c5f1c68ece",
     "core": false
   },
   "resources/speech/scene-068.m4a": {
-    "size": 72071,
-    "rev": "53ebba3b4e73139328479c8c82e98f50ec21c312310229072734731b1931c22c",
+    "size": 59588,
+    "rev": "3065c39004b4da5a0f27f89d571cfccc51c79e98b9575bdfdc75394c9c9e98b4",
     "core": false
   },
   "resources/speech/scene-068.mp4": {
-    "size": 108869,
-    "rev": "effaddcfcce1924733dca0cabf16b4a3e606fd1b8bd8db95c1f8826a43d5d795",
+    "size": 93638,
+    "rev": "3aae2cf7e1ca73caee882a7602dc0e8d2b363be169c9aaa1f19174e844163fd8",
     "core": false
   },
   "resources/speech/scene-068.vtt": {
     "size": 166,
-    "rev": "ae82d2cb0c14d288fe9bb95793291a162f68509d46c8401aede1caee48d12f46",
+    "rev": "23b4024b0a1ba0bc914234c6aff621fd00667c8c8adce10a32a0e3675e16304c",
     "core": false
   },
   "resources/speech/scene-069.m4a": {
-    "size": 101452,
-    "rev": "b83d92502342c90c4787916a13df2033c27714374a165817ec7dc10756e8f37e",
+    "size": 67586,
+    "rev": "9f99ef6f32b7ba2bf9702afcbb7fa246492d4894d8fc4403ab09ce33f269fe27",
     "core": false
   },
   "resources/speech/scene-069.mp4": {
-    "size": 165636,
-    "rev": "5255dd737200300aaf21fac27702747e70386b0c8a9bed5f0697efa09cc7930e",
+    "size": 108456,
+    "rev": "df3c35247d9580491de65bb82194b8b899b48c97141c75274ce8e167bfdcd18f",
     "core": false
   },
   "resources/speech/scene-069.vtt": {
     "size": 181,
-    "rev": "19393bd7c8623466e2565108fac6c96c4ba2243a0638d02a00a2f7f4b0f12603",
+    "rev": "0f01ecd50b28faaa2594da27cc0d6874bbfef1ee6597a731a1fff8ab3056a518",
     "core": false
   },
   "resources/speech/scene-070.m4a": {
-    "size": 89701,
-    "rev": "0b359a99d5e485e8ec05a16c2f2127ee5adb228308ea888821a606f3dd20188d",
+    "size": 63791,
+    "rev": "8d8980e8a53862337d6aaafe9892ea68970b887f543616f95e4280b801673077",
     "core": false
   },
   "resources/speech/scene-070.mp4": {
-    "size": 148919,
-    "rev": "982da1ad0f734f38ee7822e755089eb9cbae4be2db605aca867c2823d2f5cae2",
+    "size": 102135,
+    "rev": "766e0442590b2af47d06a550092143d6fb83228a0f86352e2d5a4d1daa2c84c2",
     "core": false
   },
   "resources/speech/scene-070.vtt": {
     "size": 178,
-    "rev": "ab3384a4c9a845c611722c0abf00be4dff7d8a19740b475cf4c80fa1e61c8715",
+    "rev": "3e1af64a0ebb3abe068e83b55dcfcaa134e720d759310ce1362f7ccbe8d5dec5",
     "core": false
   },
   "resources/speech/scene-071.m4a": {
-    "size": 88008,
-    "rev": "b566d632221ebde5afb3e02a079cb13b28179eae423e151edb8425a8b9c163d4",
+    "size": 63404,
+    "rev": "a5c0e21171f2bed075080c3e23893d1ee8859f2769d0dc9fb46e542fdcb7fba8",
     "core": false
   },
   "resources/speech/scene-071.mp4": {
-    "size": 128492,
-    "rev": "56c4565b279582cf57c22065aa31d33e7a69d2d128f5a06cb0227b2c7c3c461d",
+    "size": 100848,
+    "rev": "7e3ab9370183690bbd210ec0e143183d05d5d2fe6533699eaafcbc162b3aa617",
     "core": false
   },
   "resources/speech/scene-071.vtt": {
     "size": 172,
-    "rev": "fb5e5110a26c353edb38f5169b1da0cd4bc1137cbbf99cbbf4da856dd91482ba",
+    "rev": "2634e1dac7539aa52ee2ab4319b29d3a17620efaff24f7fa7f9afc350b38b670",
     "core": false
   },
   "resources/speech/scene-072.m4a": {
-    "size": 107076,
-    "rev": "b4e4b4048866cf1459791f41f29bc08973088374120f7a9ae7abb64d3a0f6440",
+    "size": 69947,
+    "rev": "054379cb2364797200cd1973c18dd29e788c6bc44a15eaf402d3116ecb346e97",
     "core": false
   },
   "resources/speech/scene-072.mp4": {
-    "size": 170522,
-    "rev": "a537fedbf0bfecdd11549145f8a227eea6e51bd224b3ad68f9fe83b09a979795",
+    "size": 109202,
+    "rev": "8c44d77cacc84d26888b02620c939584da28088fb9d43c60c3dc2699a3aeb7a7",
     "core": false
   },
   "resources/speech/scene-072.vtt": {
     "size": 181,
-    "rev": "03b017a32c7239d1717fe010e1c1d7e8667b7eccf212010e6060e157bcac32eb",
+    "rev": "b5f44b619069f92f1ae6523fb5104c2345b2976ea4cea47c4492aa1e67b6fc86",
     "core": false
   },
   "resources/speech/scene-073.m4a": {
-    "size": 80463,
-    "rev": "9ae91bcede1a1709ac7d2d2a3b7e7348d3cb422944fcfee56e6341f55f6ccc04",
+    "size": 59402,
+    "rev": "f4e0560ae9d70987796f82ddc9d11ed1c1cfb1e5a6cacbf19212cbecede4310a",
     "core": false
   },
   "resources/speech/scene-073.mp4": {
-    "size": 119360,
-    "rev": "34198b20c526e30dd1ea17746f4e51bbc4e39a5c2db3eb48ccae5a3404459413",
+    "size": 95034,
+    "rev": "b729a2ba1496bc1c28603946fc7745275f1e418379591536469134b2c1fecfb9",
     "core": false
   },
   "resources/speech/scene-073.vtt": {
     "size": 169,
-    "rev": "9b06c6d37d723e4907224b140646337b4b21293fbb253877c727efd592d9fe34",
+    "rev": "4800f981dc5a2b5ed750b7040e37c02c1fb19b7e1ac82973bd09cecfb2fcd176",
     "core": false
   },
   "resources/speech/scene-074.m4a": {
-    "size": 76440,
-    "rev": "eda4ba25066e40722499d255554d00fb7a8084b9b34d66016fee419c7a1ea623",
+    "size": 55967,
+    "rev": "9db08247e8e16abe3f12c28bc2ceaee516aa915538467586c2c940e5121c83fe",
     "core": false
   },
   "resources/speech/scene-074.mp4": {
-    "size": 129385,
-    "rev": "29a57acdc46ad2cff1bd843186c6b3790c22f0ceed19af02717de7b4f8f1f828",
+    "size": 92356,
+    "rev": "b12f940f18ca27acd45c80aa29210fdf75328b14cb89e46926818a6c6483af75",
     "core": false
   },
   "resources/speech/scene-074.vtt": {
     "size": 166,
-    "rev": "bcafd089043813cc4861e1443c91c31b0881c15a97d020912e106cc910c3c9ca",
+    "rev": "fade018c009fb3a2992ed47c6efb8917e15c5164dc51be04a04fd28436ce96e0",
     "core": false
   },
   "resources/speech/scene-075.m4a": {
-    "size": 92293,
-    "rev": "0612e2d9a84b6a0569f320d69688d33b75ed111ae7193a2cee904861799a84e8",
+    "size": 64412,
+    "rev": "1a4a2b5aea0603a13f03d2b6846a2784b214a0e4e5edb251203b21aed02e4353",
     "core": false
   },
   "resources/speech/scene-075.mp4": {
-    "size": 151521,
-    "rev": "14b65322478544283a06d097ef6ee3aa87c5db070e2f9c96f5ce5338228c3007",
+    "size": 102001,
+    "rev": "bfbe4135c793ecd288228995e46c7473bbe8b731f3dae5d6d86170fe0ea6c5ca",
     "core": false
   },
   "resources/speech/scene-075.vtt": {
     "size": 178,
-    "rev": "e147b4d063c11880d4bb2ee76da4fbba6cf274c3f1b9f72c6d53b5ab4994701c",
+    "rev": "d9bf4c37136cdbe8e9d4e04f4709f0932bdec0c402385cbdfebd3ce97f7a02dd",
     "core": false
   },
   "resources/speech/scene-076.m4a": {
-    "size": 83238,
-    "rev": "de39bf2f1a22a07555197c5fe9670c10b63b748af0c4ee3efd00898e42606089",
+    "size": 57164,
+    "rev": "4b06ce3a065988734065b001c07d0873d2d7dc76f30a3119fc479207d96616d0",
     "core": false
   },
   "resources/speech/scene-076.mp4": {
-    "size": 139383,
-    "rev": "e4b8e670597a071360b17fd22d533356263a72803fde22944987959394f7f8ea",
+    "size": 94054,
+    "rev": "3a01d0eb6a755f1b5a78cbe7cadb77677181029cfb9e544387c2eb7a0a556307",
     "core": false
   },
   "resources/speech/scene-076.vtt": {
     "size": 169,
-    "rev": "38f926e7973bd652e6d79cbcdb0206fcbe2396b1c72e166a74923f700aebea2f",
+    "rev": "824e90dff0254a8d8a667e78daa68a34f311dac494497c13e448d5f5f9cfd057",
     "core": false
   },
   "resources/speech/scene-077.m4a": {
-    "size": 80308,
-    "rev": "18290e901fce612369185dbbcc70543e2bb388da8a12f9f79a2ce26e0b99d5e2",
+    "size": 57513,
+    "rev": "af0cd1606db8579836f710bf923ccd17bed9468276684d36794d2cec0f76459b",
     "core": false
   },
   "resources/speech/scene-077.mp4": {
-    "size": 122097,
-    "rev": "205a6495b87cdc26bd96ea75cb4cd348534ca097dc3fe4d87cb2d540c52fa672",
+    "size": 96442,
+    "rev": "eef9b9d7a628ceba051ce31625c370973069ab52b07b378acc0785504aac0716",
     "core": false
   },
   "resources/speech/scene-077.vtt": {
     "size": 175,
-    "rev": "0234cdfceb2f4a1512027ad6a4b5cb9245fbcf320804e6a98de3f56b02a171a5",
+    "rev": "1de90e18a195e6e06d89b954a5ff818f84f165564f55e8b1f40d19f41b311229",
     "core": false
   },
   "resources/speech/scene-078.m4a": {
-    "size": 97551,
-    "rev": "0a024720f30cb97596f1bfb6cd7d10ee41014af141812c18218c52e5363104ac",
+    "size": 67428,
+    "rev": "e88506538b45df731528894fa6118d31f47832e50e67dc82e272d67fcf57a0b1",
     "core": false
   },
   "resources/speech/scene-078.mp4": {
-    "size": 160635,
-    "rev": "0af902e1db803f871b41e4aca6b1de5d31d3bd9695ee04e36e664909e72cd67c",
+    "size": 107241,
+    "rev": "3846cf8bc4c79a5c4f6ff8154bf6801817112c78a5ba14ff18c854c7bcd8da40",
     "core": false
   },
   "resources/speech/scene-078.vtt": {
     "size": 181,
-    "rev": "b4f32f13865149c89f690d541f2dad357ab6cabfe6a9df2bd7c9f3c7e90741b1",
+    "rev": "5316c2c46ffbeece3794f59a14000ea7dfa0453b16800ab54b0c4f61c3cc2866",
     "core": false
   },
   "resources/speech/scene-079.m4a": {
-    "size": 105461,
-    "rev": "6ee033771bfe85bf6ded63e597706fe7cb7e3c3d91dd51d3c54f0ba62105ce25",
+    "size": 76422,
+    "rev": "f4e3379292874f603b9159f138e54c0e456fe5d122fbe53214947523e5ef7a98",
     "core": false
   },
   "resources/speech/scene-079.mp4": {
-    "size": 171696,
-    "rev": "3499bdaaf9b92d642ef8113de2d918efb08e44431b6240dd48a9e82f33001f90",
+    "size": 117881,
+    "rev": "d6bd2fc9e23c27a2aebe33b6540c424ba0d0cb54576f6171cd711de56e43ef1f",
     "core": false
   },
   "resources/speech/scene-079.vtt": {
     "size": 187,
-    "rev": "9721652d0ea1042a2f6908f59b7e4d644f7db1024b950829c80c42eeb359f856",
+    "rev": "6005c4769575ad5774e927c1c332fb176bac6d0fe83d1ce25ed1a747475f46ae",
     "core": false
   },
   "resources/speech/scene-080.m4a": {
-    "size": 90546,
-    "rev": "a796be7ceced80b843b34d18fd19f9a6963afe6e5d5d4e94729137fc38137a5d",
+    "size": 61349,
+    "rev": "0ce1770366c8460ab3b32232fa563fc3386e4b72ecdd4191697e914db8a2830d",
     "core": false
   },
   "resources/speech/scene-080.mp4": {
-    "size": 149194,
-    "rev": "812cadc9cbe851f4bfe07c379490f9656a98231e92b9ae197c096224db235bc0",
+    "size": 97463,
+    "rev": "802bf8b7dfd91741910414966a804044fce96942e837da76340f832282d53d64",
     "core": false
   },
   "resources/speech/scene-080.vtt": {
     "size": 175,
-    "rev": "184a3ec3c1b113311f37810f388cb112056871c71eda8c239e468841cefb1f6f",
+    "rev": "1bebe88d9c9877f8e538d75d1da886a0363b8c57ce870548763eda2373bce7be",
     "core": false
   },
   "resources/speech/scene-081.m4a": {
-    "size": 80922,
-    "rev": "0fbce88c5b0fc8b458a88dbe70f9e1d6b3f1f98f889368a28995d93da3dd5cbd",
+    "size": 59484,
+    "rev": "ed0422f22f3e6fdb23210ffefd06979468b2c0d5310e71c75c328e0cc5939469",
     "core": false
   },
   "resources/speech/scene-081.mp4": {
-    "size": 132946,
-    "rev": "24bddd6b6120d2e8fdd30e6181b04fd50b1dc1dd81d101cbce71a8f9b7aa246a",
+    "size": 96825,
+    "rev": "d5bcb7bee8105a81fec984b29650de0d6cd31b7546036b7d329d6c2c11a8c6d2",
     "core": false
   },
   "resources/speech/scene-081.vtt": {
     "size": 172,
-    "rev": "37e1de640f4300344e0c2c5ecaa0fcf46eb52955d52ac40d0b99b947283b0229",
+    "rev": "4b50fb8190460884f3607eb5ee7a2ea8f5c348ca401c108ab2e20af2ef6c83da",
     "core": false
   },
   "resources/speech/scene-082.m4a": {
-    "size": 92685,
-    "rev": "53584251dfad21b23fb29a47442d34123d1ce23d8799a80ef2a76137cdea1e56",
+    "size": 65379,
+    "rev": "3c48b17ffc59ad8aaf7ad4631193d33211cef4e7ff54327b9ea4a605807bf238",
     "core": false
   },
   "resources/speech/scene-082.mp4": {
-    "size": 152326,
-    "rev": "55cb5ad5a61d9dd9f9fa51ac8b8c0f3cdbba1b484ca4fdc050198e8437d62fe1",
+    "size": 104520,
+    "rev": "89d2de066fb9429d2f0058c4d5fa917107da519b9310261b0403e6068724fb9e",
     "core": false
   },
   "resources/speech/scene-082.vtt": {
     "size": 178,
-    "rev": "a2512e500dcdfdc4b5090192d042142d5de859628fb788fb0ccfc61100dcddfb",
+    "rev": "6559fba1b628cb05096ec34099d43b2434ad7c7777753b2bc733cf7feb804015",
     "core": false
   },
   "resources/speech/scene-083.m4a": {
-    "size": 93751,
-    "rev": "8ddfbaf7339afd4b58f16259d7b0a582dca91481eeccf6d3f7edac4d196dc585",
+    "size": 62800,
+    "rev": "14352b17ca04ba99414691b1f4d66e2b1a7717ca8c9457db435dadf146cd461a",
     "core": false
   },
   "resources/speech/scene-083.mp4": {
-    "size": 149528,
-    "rev": "be36c465b2cf5d011521711029710dc7116bc97e1e107263b2242d6d92488c5d",
+    "size": 101552,
+    "rev": "46adb8dd0582fdd6f583d071338dddb32f45de26710266fe80f3d385d70f7e12",
     "core": false
   },
   "resources/speech/scene-083.vtt": {
     "size": 181,
-    "rev": "187491324790bf17f8f4796d98a667f8445c7535911085841edfaa5c3ddf2c95",
+    "rev": "3c53a8293f756334aba744f85566611379bad35840962fbe1dbd53292c9dd40c",
     "core": false
   },
   "resources/speech/scene-084.m4a": {
-    "size": 92478,
-    "rev": "a11ed69400f87579f79cda94375fb8b43f8ce26f03eaace33392eb22712e8d29",
+    "size": 65870,
+    "rev": "2f3269a77748b6e80a11e7c27725db692dd03f12b746514da973ac3e424e5421",
     "core": false
   },
   "resources/speech/scene-084.mp4": {
-    "size": 154556,
-    "rev": "a275f8d4fa9975e41e7fd23923e12d10c2a606dabecfa7f63cf31d372f13ee19",
+    "size": 103720,
+    "rev": "99df71e5a72053d352ee2c775996793ebe1bd09d423f649c43525b702701f907",
     "core": false
   },
   "resources/speech/scene-084.vtt": {
     "size": 175,
-    "rev": "5b5bf99501ee973d199746e51237e64adf930cbf7581700bd09520381a0d0639",
+    "rev": "2b317736d3b39ad26a432ad79a41979ba517121307bf9bfd8e354153e196095a",
     "core": false
   },
   "resources/speech/scene-085.m4a": {
-    "size": 99579,
-    "rev": "4d00e5bffa7d5c6ddfa60cb0d54dee55134910fa7d7684eecf3c608a28889355",
+    "size": 68991,
+    "rev": "6bc2670f08d44a8b728641e161d5ff5240a51bc93dbbd3f038f608e709241dd4",
     "core": false
   },
   "resources/speech/scene-085.mp4": {
-    "size": 159863,
-    "rev": "08a422c80f5a54cbb840bae78271ba281420131417582a8d2bffa898a63a3215",
+    "size": 108960,
+    "rev": "997294e78e68e8c040eaca64d9187f80fe7d55e3f180d94c8c59ca434611fe9a",
     "core": false
   },
   "resources/speech/scene-085.vtt": {
     "size": 181,
-    "rev": "fa0b410722bff80c0e5b7ac274671c4d8d8b10592019b031ace191550cf3c7e0",
+    "rev": "21398bf33172f25c698da690e491be1981c2ed667cc9c7677ba2836243253ead",
     "core": false
   },
   "resources/speech/scene-086.m4a": {
-    "size": 97003,
-    "rev": "cf39a4f339960cebc3cdc317b5e139137457df06350d465b9d84339c246f254f",
+    "size": 64107,
+    "rev": "c4e5185cca38bd96f7e3d94306e6d2b9d90efc0e2c7965639da6fcba50ba4e38",
     "core": false
   },
   "resources/speech/scene-086.mp4": {
-    "size": 153212,
-    "rev": "e7066690f1e6d8a7b7558c3e4092dd5abf3804540524d5b0100adc32ace2aaad",
+    "size": 101408,
+    "rev": "1e475dd38300563531321942d48dfc550e7925c4000511b935255dc98c03adc7",
     "core": false
   },
   "resources/speech/scene-086.vtt": {
     "size": 184,
-    "rev": "e09b4137c901ce8c4befb08ef2a69712dcc5a2a44a0cb3d61debe5308f3ea4e5",
+    "rev": "b71184d58a790ec61a1a5b82d90d5655c4bc70c1d8dfbcdcdb707621050aa86c",
     "core": false
   },
   "resources/speech/scene-087.m4a": {
-    "size": 76382,
-    "rev": "8ec68b8b45f194d01c34b4490034a4960a61da6eb9e3044ebb28aa99327d08df",
+    "size": 55985,
+    "rev": "02d7a8b93d7492fd1e3c4408fa0713457837627ce754886a9cdc6d9cced952b0",
     "core": false
   },
   "resources/speech/scene-087.mp4": {
-    "size": 113867,
-    "rev": "2a34bc6dcea27a15ef4100be959667e5d6523b487241d1b9ac0a69a8ee6f083c",
+    "size": 90486,
+    "rev": "6c2e01868462a3c24862d7809bf573444fb5a0ca8e0346c23a6788f60015fb82",
     "core": false
   },
   "resources/speech/scene-087.vtt": {
     "size": 166,
-    "rev": "d6988d095e58fcc7bab7524adf82b134807209118012809aa9d2a9f5b031d18e",
+    "rev": "756438a43e0c9755d5c4151be8062447edf7c0575f90cfb8fe82a4bc0798cf86",
     "core": false
   },
   "resources/speech/scene-088.m4a": {
-    "size": 80344,
-    "rev": "855801ad8979369e9eb83feead55820d942ecb2a9975a3953968dcf7f349074b",
+    "size": 57163,
+    "rev": "ec5cebba9fb7800088f47d7d1cec7d8e6d388c67d8df1e59bd9c8890ca9c061e",
     "core": false
   },
   "resources/speech/scene-088.mp4": {
-    "size": 134358,
-    "rev": "494b7cb47b09a3ae90a97b178d650e1848ff1461b69d6a240d11059e85407fee",
+    "size": 94152,
+    "rev": "b1e9d7824bb25ae3e1e40ed119276f4d9db61fccf5930cc784196c246ee553b3",
     "core": false
   },
   "resources/speech/scene-088.vtt": {
     "size": 172,
-    "rev": "91eaef86ff1c927f918a5f516ed4b0f3cb6ea58e3e78e400298f44d0623055c9",
+    "rev": "f7866afc0278c44caabcfbbcb1867c5ae8f60601e6d121cb111c214ac057e71d",
     "core": false
   },
   "resources/speech/scene-089.m4a": {
-    "size": 78291,
-    "rev": "18d20624e8412ae5ae20ae32cd5365236ff07a2c531b073be4c8da2a6ce5407d",
+    "size": 65198,
+    "rev": "096e442730d5ec8bfa1c7b018d649b75e2af11599e9d81add86d5849cbafc8f1",
     "core": false
   },
   "resources/speech/scene-089.mp4": {
-    "size": 133943,
-    "rev": "b5f422f28a8f86aa9f1704797c93b99280e2b91efce4604c61b3269b640044e9",
+    "size": 100705,
+    "rev": "920f16172280ad6c0f2d9cfbcda4471d7a2927e10da2c36a6a135d6ea8923844",
     "core": false
   },
   "resources/speech/scene-089.vtt": {
     "size": 175,
-    "rev": "29c9db2b1f2b58c9c0a2532648d07523a6bd945a68a32b0d2fb4ad8dbb9d6f2f",
+    "rev": "779d0c6c72712f497eb8b64b291282e97cbd1d90d28c4ef2cc3dba419a6fe149",
     "core": false
   },
   "resources/speech/scene-090.m4a": {
-    "size": 82994,
-    "rev": "d6fcd8a6ed241e96ec273893b4cd17bac8ad565fb5d3e17d979b885a42d5cdf3",
+    "size": 66166,
+    "rev": "e1a14b041cd1ebcac84a45a8d2626b70845ecccc41f8bb6297a0dc44533a40cc",
     "core": false
   },
   "resources/speech/scene-090.mp4": {
-    "size": 135636,
-    "rev": "40cdc1be62749d7b31b766dcb45907ebdfd9a1c980115179f336808a3bee2967",
+    "size": 103300,
+    "rev": "f79bd4e2070e9810c9eae7fb3e50ee8cbe10b79979d79733ccc416e57eff2573",
     "core": false
   },
   "resources/speech/scene-090.vtt": {
     "size": 178,
-    "rev": "ace56cdc85f361bf40b5803c4ed6a550ce4523f7f7bbabfe773211ae41e5e886",
+    "rev": "9a77b16a56cab731ce3cb6741ae1d9ac5f6a93a1ca9154807921dc280e6cd2d3",
     "core": false
   },
   "resources/speech/scene-091.m4a": {
-    "size": 81659,
-    "rev": "eab77f78b59a4af03b1945d26d31650eb72eba61d4c716ea88aa178f2addcc9e",
+    "size": 57147,
+    "rev": "e75c9fbe605ddc7bf9f7ed984a23e6207bafa9a430b82c72e23b522416d921c9",
     "core": false
   },
   "resources/speech/scene-091.mp4": {
-    "size": 121019,
-    "rev": "48734ef4e559fabb99822c658de288531164425f4210881ab41839a188bc7349",
+    "size": 93578,
+    "rev": "7366e0788a2db7035f8627495a7857d07d46b08c5c1f26d0dde61ed60aee2f03",
     "core": false
   },
   "resources/speech/scene-091.vtt": {
     "size": 169,
-    "rev": "921e7367595a1836035d63f9940e99c5bd799cf76fb9fe2262aa48266658a501",
+    "rev": "4ffea84a16e9a8698adb42de75ba936d3614a619ad530341e8b21c890ec98764",
     "core": false
   },
   "resources/speech/scene-092.m4a": {
-    "size": 93733,
-    "rev": "66868b71423f7ffb4448bac4cc206bae12751c59ea6268219b620ca3990a7dde",
+    "size": 67899,
+    "rev": "14077611d207b6428d63d704fa9ff3e7be62b12ff2e07763eae198b243a5bbfb",
     "core": false
   },
   "resources/speech/scene-092.mp4": {
-    "size": 153853,
-    "rev": "b1f68c0ad6201457c7ccacd1e2050f0b4dfa1126fda4ea287cd648bbc75ed4a1",
+    "size": 107391,
+    "rev": "c3a5a56aa9a22c3ab6a51d493ea97e2148b41f7ebdbf0e70f8e5b2d7ec5b4072",
     "core": false
   },
   "resources/speech/scene-092.vtt": {
     "size": 184,
-    "rev": "61b06e7c9385ecf74f056f79c6832ed36c9f58ec23ecc9bb8ac5b842d4372dba",
+    "rev": "2336c7667b7f08de7acb2aa3cca26aaf150ef3501f5afeade86a75385ade90f6",
     "core": false
   },
   "resources/speech/scene-093.m4a": {
-    "size": 76118,
-    "rev": "d4bb2655cf7e2971a8b4da6bfc9f9953e0c09fa30632c88a35f2ff63c420cfd5",
+    "size": 59836,
+    "rev": "2b22e73913174d3513218eeefe7dfa44d192465f4ed144dc27b3e338e613c539",
     "core": false
   },
   "resources/speech/scene-093.mp4": {
-    "size": 113798,
-    "rev": "522fb2967d9038f22cc2d666e8df136a913c16be52605ebd151d569703958286",
+    "size": 94295,
+    "rev": "f7ee25a9e9424f166685acd77a86164eb418513dfa3eb989836ee564f92107ee",
     "core": false
   },
   "resources/speech/scene-093.vtt": {
     "size": 178,
-    "rev": "243f3ee90d43fd85cea4dec0ee140887c3f1f7aa15f306f3eee526800b728647",
+    "rev": "426874d9749a05dd30be6158efa309b486e6dcf61d6bb7cd10c54029a6510fff",
     "core": false
   },
   "resources/speech/scene-094.m4a": {
-    "size": 91789,
-    "rev": "3e743129b56ff77f63bab3bfd3f80eff311fd46c32a349701035b990761ede59",
+    "size": 64863,
+    "rev": "54720fd48283bca2de4e3aa377e055ee2c42bf37b4ead7b892091519d5b63200",
     "core": false
   },
   "resources/speech/scene-094.mp4": {
-    "size": 150329,
-    "rev": "ca00cc481f79c1f31f7a342f6bb70ecb90b49eff7e38a7ad87a479cfcfc808d2",
+    "size": 102972,
+    "rev": "06dfbc0a94719099f0d5eec5e949aba77d23652755b6a8c9c9b9e3ac460582b1",
     "core": false
   },
   "resources/speech/scene-094.vtt": {
     "size": 175,
-    "rev": "d274021d8ba18f000c6160b38ba1e5deb26907e63b4f1830654a2989a1932ddd",
+    "rev": "33f602a100f42134527ac5dc234b2853eebdf9cc2f7160b8d7de6ab2166c7deb",
     "core": false
   },
   "resources/speech/scene-095.m4a": {
-    "size": 104964,
-    "rev": "26d6940b9690b777b9106ebd5089a78ddd5840ef03e2de78213c2d4e948059f9",
+    "size": 77390,
+    "rev": "c2ad579c9938c830151b069b73752c8b97559e19a368dce9df38e15cd840d68c",
     "core": false
   },
   "resources/speech/scene-095.mp4": {
-    "size": 172111,
-    "rev": "74b3b1783b1ce65c025b0097dd96856a91953973b406ca2d9290fdb2a8221b04",
+    "size": 119864,
+    "rev": "cdc202a5c1529c5986626edf303c123ee2b3526b232b355eccd5eba9d8405b99",
     "core": false
   },
   "resources/speech/scene-095.vtt": {
     "size": 193,
-    "rev": "c2f602409ab32c23262aee7f557076e87093f69ff2cf0d23f0fd9655915c41d2",
+    "rev": "5775cf278d9ef9cb767825f4b26848a8ad18890c9e94fa9dcd1ac0d76a48ec82",
     "core": false
   },
   "resources/speech/scene-096.m4a": {
-    "size": 113384,
-    "rev": "6d06b03778fb3d7c59c462a59b633600c8b5fef1bc836ae4679ba9fc8ee8b6b8",
+    "size": 75545,
+    "rev": "6ad89cd9b3e270ff2a35ef77cfa8bb4dc5b3985ea6d1047ae9cd4410953b60d8",
     "core": false
   },
   "resources/speech/scene-096.mp4": {
-    "size": 182903,
-    "rev": "d5b7fa4742c9c1ddafd250d7206c614d29dfff9ddb9f2c43c4b11055adf92c14",
+    "size": 118616,
+    "rev": "5e3701d58cd0972b947577b3686533e27175ec856d44f897aa1c4111d49acb8f",
     "core": false
   },
   "resources/speech/scene-096.vtt": {
     "size": 196,
-    "rev": "10755c0767ffc3b04102a0d999e7e867ca7372d7a36bbbfc9862fd52cae0cfae",
+    "rev": "6f3a37c981b0b171eb40ea87b30c518024fc737ee5fc783c8bd2aeb64ab91750",
     "core": false
   },
   "resources/speech/shop.m4a": {
-    "size": 62376,
-    "rev": "8b7f837b4de407ae8d8ba089a67e06adf81812a816f077f6a898893ffb61b51e",
+    "size": 50801,
+    "rev": "45b4d03ff2a6bdadcd5702312a0eaf9ef31da36bea0dec11ef1e3c61e7824620",
     "core": false
   },
   "resources/speech/shop.mp4": {
-    "size": 99976,
-    "rev": "91449f0ff8a15c36135039eb352ba60840c5c38968471e47ae17e05c0455e0af",
+    "size": 85103,
+    "rev": "cdf582dbcf45b3a4c61728eb9c42a73c866a5a38e8bfceaedf6b711856ac32d0",
     "core": false
   },
   "resources/speech/shop.vtt": {
     "size": 160,
-    "rev": "8d95ad7b26ca6bea4cb955cf704149b9871dc72df62aea4340577bc3292e41a6",
+    "rev": "daf9464a25ee1012d496831e31c1995421aebfd9514f3f6a72f43b57a1d9fcc7",
     "core": false
   },
   "resources/speech/slow.m4a": {
-    "size": 71276,
-    "rev": "1933d4df1e6d192d405f46c1d6bd118a7d612da580b5370547364680f283adf6",
+    "size": 51018,
+    "rev": "2f50ca3fd7d234e65757a1d817a186b69195d8995c9423d83a216a5975ebccc1",
     "core": false
   },
   "resources/speech/slow.mp4": {
-    "size": 108493,
-    "rev": "757877924601ca62a0480bc197ec23117b528a3f9cb2d0f0a2abcd9e63280b48",
+    "size": 85113,
+    "rev": "afd6416b0389725b1c5356b8de522cd64b6c57dcc700fd05ce14fbd1f10aa78a",
     "core": false
   },
   "resources/speech/slow.vtt": {
     "size": 163,
-    "rev": "f2950c9c9bd345b40473b03e02dc5abedaf72d539f55fa89bca97ded24537506",
+    "rev": "b4e23dada5fb1a5aec1e3321992438e87fac2d2fdb815155b76f4b64f44fa946",
     "core": false
   },
   "resources/speech/third.m4a": {
-    "size": 78328,
-    "rev": "b21327df0c8ef83003eb02509216f942554f6b8429e491172c8bb918f37109bc",
+    "size": 64700,
+    "rev": "e445f7e57aa7ec827a5f811bbc07e3ee1953fb4f916cf9e09f2dbc7873e2b675",
     "core": false
   },
   "resources/speech/third.mp4": {
-    "size": 118083,
-    "rev": "fbb711a059f799b3dd76c09e78950e5661b469d767d7856e6eaa184a0f22401c",
+    "size": 101301,
+    "rev": "fe124cdd7eee504466ebf6a79ab93267bc2ea6ae0a8932cffa0d0e728ea10675",
     "core": false
   },
   "resources/speech/third.vtt": {
     "size": 169,
-    "rev": "99def5f728ddf6de2fc5643ac6e6fc84a94ad13d92a6e55257d4972e2d527330",
+    "rev": "49aa0eab10fe1394dad17f4bca08979c298bc72d9fc1b7e79b6f5097919814aa",
     "core": false
   },
   "resources/speech/visit.m4a": {
-    "size": 87056,
-    "rev": "5181cf8a1f5676a99e2c469d739773ff2dbb6af3b81e6db0b07c46f4b4a844e6",
+    "size": 61516,
+    "rev": "fe8b823451e3d6d26b1a4a0423a6e291938610cf2e5b35cff6de4a2a1627e134",
     "core": false
   },
   "resources/speech/visit.mp4": {
-    "size": 135070,
-    "rev": "751ff90cac8a40557018e6025d92f2201b43129cd7ce2218581fa11beee46669",
+    "size": 97019,
+    "rev": "51a822cda419a126ff96e96bbc41b6119c622abcdea86e92c78a2de7cbba864b",
     "core": false
   },
   "resources/speech/visit.vtt": {
     "size": 175,
-    "rev": "898e7c80279cfdb1c7ba60a43400bf43a536afb53089edade06af607caa7c128",
+    "rev": "0912fbf94922179a8bdb13585e7924e438a46460d57dd4945c636e776bc57bf8",
     "core": false
   },
   "resources/speech/wait.m4a": {
-    "size": 83313,
-    "rev": "046d6b3c1d3a74ba2de566be5fd8ea81d67b37c580e63f6188af7971d7d6af77",
+    "size": 54888,
+    "rev": "206efdbd8a0a25bc6cd352d0bd8f16ef706bd1eb26def4c545a904f163845fab",
     "core": false
   },
   "resources/speech/wait.mp4": {
-    "size": 145312,
-    "rev": "6aaba95cb2d5354e05718b728e117d876e643168d60385514e7ca62fc3304604",
+    "size": 92197,
+    "rev": "2175cd3074c4a52dcab4283384a0be18a98807fd23d27ac3ac53d0d4b0fbb63f",
     "core": false
   },
   "resources/speech/wait.vtt": {
     "size": 169,
-    "rev": "bc0e03c2a7eb3ea729df1c4625d5aeb007ccbd95713695ab322077623fcf93f0",
+    "rev": "d62f6c050d3cbeeb0e8bb33ca8391d0ac3e8586ff6ba041fc8cd4e1781822f0d",
     "core": false
   },
   "resources/speech/wrong.m4a": {
-    "size": 74387,
-    "rev": "4e5a10aee6bd8a9125215ce6f8e2b03b7ab3700a765fd683279c082f51958462",
+    "size": 63742,
+    "rev": "c281d64f813837c917ed4fde8ea3651758c5f3ddca9c5e9fda11a5252644d75d",
     "core": false
   },
   "resources/speech/wrong.mp4": {
-    "size": 113586,
-    "rev": "8e1004eff52c9d2bf38644a4dcb97639b77c12aa4a08a11ae0bb18f7d3f0cdfa",
+    "size": 100294,
+    "rev": "c06d81048bb92afeff0efbc1728c5c8c79e6d13d93e27af4099756f7a95643e4",
     "core": false
   },
   "resources/speech/wrong.vtt": {
     "size": 175,
-    "rev": "f53e9ff39cbe9845972e9ece57af6bf61be38bcdcba6a0270258bcadef82caeb",
+    "rev": "50c23c3cd1e68f86cdfcf5f785afa1863d0251a4b9b5cadcc386bf99d51532f1",
     "core": false
   }
 };

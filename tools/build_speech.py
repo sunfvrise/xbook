@@ -1,24 +1,22 @@
 """Build the site's narrated communication examples, locally.
 
-Requires Python, Pillow, espeakng-loader, imageio-ffmpeg and a Chinese font.
+Requires macOS with its Tingting Mandarin voice, Python, Pillow and imageio-ffmpeg.
 Set XBOOK_FONT to override the macOS default. No remote voice service.
+Build into --output first to review a complete batch before replacing site assets.
 """
 import argparse
-import ctypes as c
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import tempfile
 import wave
 
 from PIL import Image, ImageDraw, ImageFont
-import espeakng_loader
 import imageio_ffmpeg
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "resources" / "speech"
-OUT.mkdir(parents=True, exist_ok=True)
 FONT = os.environ.get("XBOOK_FONT", "/System/Library/Fonts/Hiragino Sans GB.ttc")
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 # Each step is a spoken line, the visible prompt, and the highlighted response.
@@ -52,39 +50,39 @@ for key, title, _, labels, lines in json.loads(dialogues):
     LESSONS[key] = (title, labels, [(line, line, -1) for line in lines])
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("lessons", nargs="*", help="Only rebuild these lesson IDs; omit to rebuild all.")
-selected = parser.parse_args().lessons
+parser.add_argument("--output", type=Path, default=ROOT/"resources/speech",
+                    help="Destination for the matching audio, video and subtitles.")
+args = parser.parse_args()
+selected = args.lessons
 if any(key not in LESSONS for key in selected):
     parser.error("Unknown lesson ID")
 if selected:
     LESSONS = {key: LESSONS[key] for key in selected}
-engine = espeakng_loader.load_library()
-data = espeakng_loader.get_data_path().encode()
-rate = engine.espeak_Initialize(2, 0, data, 0)
-if rate <= 0 or engine.espeak_SetVoiceByName(b"cmn") != 0:
-    raise RuntimeError("Mandarin voice unavailable")
-engine.espeak_SetParameter(1, 135, 0)
-samples = bytearray()
-
-
-@c.CFUNCTYPE(c.c_int, c.POINTER(c.c_short), c.c_int, c.c_void_p)
-def receive(buf, count, _):
-    if buf and count:
-        samples.extend(c.string_at(buf, count * 2))
-    return 0
-
-
-engine.espeak_SetSynthCallback(receive)
+OUT = args.output.resolve()
+OUT.mkdir(parents=True, exist_ok=True)
+SAY = shutil.which("say")
+if not SAY:
+    parser.error("This build requires the macOS say command and its Tingting Mandarin voice.")
+VOICE = "Tingting"
+VOICE_RATE = 150
+rate = 22050
 
 
 def speech(text):
-    samples.clear()
-    buf = c.create_string_buffer(text.encode())
-    if engine.espeak_Synth(buf, len(buf), 0, 1, 0, 1, None, None):
-        raise RuntimeError(text)
-    engine.espeak_Synchronize()
+    # Use a file so punctuation and any leading '-' stay speech, never CLI options.
+    with tempfile.TemporaryDirectory() as directory:
+        folder = Path(directory)
+        source, audio = folder/"line.txt", folder/"line.aiff"
+        source.write_text(text, encoding="utf-8")
+        subprocess.run([SAY, "-v", VOICE, "-r", str(VOICE_RATE),
+                        "-f", str(source), "-o", str(audio)], check=True, timeout=60)
+        samples = subprocess.run(
+            [FF, "-loglevel", "error", "-i", str(audio), "-ac", "1",
+             "-ar", str(rate), "-f", "s16le", "-"],
+            check=True, capture_output=True, timeout=60).stdout
     if len(samples) < rate // 4 or not any(samples):
         raise RuntimeError("empty speech: " + text)
-    return bytes(samples)
+    return samples
 
 
 def frame(title, labels, prompt, active, step, target):
@@ -138,6 +136,7 @@ def stamp(s):
 with tempfile.TemporaryDirectory() as tmp:
     t = Path(tmp)
     for key, (title, labels, lines) in LESSONS.items():
+        print(f"Building {key}: {title} [{VOICE}, {VOICE_RATE}]", flush=True)
         pcm = bytearray()
         cues = ["WEBVTT\n"]
         playlist = []
@@ -160,4 +159,6 @@ with tempfile.TemporaryDirectory() as tmp:
         def encode(args):
             subprocess.run([FF,"-loglevel","error","-y",*map(str,args)],check=True)
         encode(["-i",t/"audio.wav","-c:a","aac","-b:a","80k","-movflags","+faststart",OUT/f"{key}.m4a"])
-        encode(["-f","concat","-safe","0","-i",t/"frames.txt","-i",OUT/f"{key}.m4a","-vf","fps=12,format=yuv420p","-c:v","libx264","-c:a","copy","-movflags","+faststart",OUT/f"{key}.mp4"])
+        encode(["-f","concat","-safe","0","-i",t/"frames.txt","-i",OUT/f"{key}.m4a",
+                "-vf","fps=12,format=yuv420p","-c:v","libx264","-c:a","copy",
+                "-t",f"{len(pcm)/(rate*2):.6f}","-movflags","+faststart",OUT/f"{key}.mp4"])

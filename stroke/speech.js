@@ -133,7 +133,7 @@
     const host = card.querySelector(".player");
     if (!host || host.childElementCount) return;
     const base = `../resources/speech/${card.dataset.lesson}`;
-    host.innerHTML = `<p class="media-label">听一段示范 <span>合成语音</span></p><video controls playsinline preload="none" aria-label="对话示范视频" src="${base}.mp4"><track kind="captions" src="${base}.vtt" srclang="zh" label="中文" default></video>
+    host.innerHTML = `<p class="media-label">听一段示范 <span>普通话女声 · 合成</span></p><video controls playsinline preload="none" aria-label="对话示范视频" src="${base}.mp4"><track kind="captions" src="${base}.vtt" srclang="zh" label="中文" default></video>
       <details><summary>只听音频与调速</summary><audio controls preload="none" aria-label="普通话示范" src="${base}.m4a"></audio><label>播放速度 <select><option value=".75">0.75 倍</option><option value="1" selected>正常</option><option value="1.25">1.25 倍</option></select></label></details>`;
     const media = [...host.querySelectorAll("audio,video")];
     host.querySelector("select").onchange = e => media.forEach(m => m.playbackRate = Number(e.target.value));
